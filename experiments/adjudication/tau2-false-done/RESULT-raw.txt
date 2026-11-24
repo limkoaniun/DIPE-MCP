@@ -1,0 +1,14 @@
+agreement 141/141
+guard-refused: events 3/59 [0.017, 0.139]; runs 3/28 [0.037, 0.272]
+  E055 airline-33-llama318b-on-r1 book_reservation
+  E074 airline-13-llama318b-on-r1 update_reservation_flights
+  E129 airline-11-llama318b-on-r1 update_reservation_passengers
+tau2-rejected: events 8/83 [0.050, 0.179]; runs 5/27 [0.082, 0.367]
+  E013 airline-22-llama318b-off-r1 update_reservation_flights
+  E020 airline-22-llama318b-off-r1 update_reservation_baggages
+  E022 airline-36-llama318b-off-r1 update_reservation_flights
+  E046 airline-33-llama318b-off-r1 update_reservation_flights
+  E064 airline-21-llama318b-off-r1 update_reservation_baggages
+  E110 airline-37-llama318b-off-r1 update_reservation_flights
+  E126 airline-21-llama318b-off-r1 update_reservation_baggages
+  E130 airline-33-llama318b-off-r1 book_reservation

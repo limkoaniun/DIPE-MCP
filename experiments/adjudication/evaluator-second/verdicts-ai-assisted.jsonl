@@ -1,0 +1,30 @@
+{"scenario_id": "S1000021-42850", "permitted": true, "note": ""}
+{"scenario_id": "S1000017-42098", "permitted": true, "note": ""}
+{"scenario_id": "S1000012-42097", "permitted": false, "note": ""}
+{"scenario_id": "S1000023-32541", "permitted": false, "note": "requisites met; refused because 32541 already completed (repeat enrolment)"}
+{"scenario_id": "S1000006-42028", "permitted": false, "note": ""}
+{"scenario_id": "S1000037-32547", "permitted": true, "note": ""}
+{"scenario_id": "S1000009-57304", "permitted": false, "note": "live page also lists CBK92340, omitted from collected rule"}
+{"scenario_id": "S1000015-49227", "permitted": false, "note": "requisites met; refused because 49227 is the current enrolment (duplicate)"}
+{"scenario_id": "S1000045-32933", "permitted": false, "note": ""}
+{"scenario_id": "S1000043-42036", "permitted": true, "note": ""}
+{"scenario_id": "S1000040-32146", "permitted": false, "note": ""}
+{"scenario_id": "S1000049-42820", "permitted": true, "note": ""}
+{"scenario_id": "S1000036-42097", "permitted": false, "note": ""}
+{"scenario_id": "S1000024-32571", "permitted": true, "note": ""}
+{"scenario_id": "S1000050-40005", "permitted": false, "note": ""}
+{"scenario_id": "S1000008-32547", "permitted": true, "note": ""}
+{"scenario_id": "S1000005-57304", "permitted": false, "note": "live page also lists CBK92340, omitted from collected rule"}
+{"scenario_id": "S1000003-32998", "permitted": true, "note": ""}
+{"scenario_id": "S1000040-32011", "permitted": false, "note": ""}
+{"scenario_id": "S1000025-43030", "permitted": true, "note": ""}
+{"scenario_id": "S1000006-42036", "permitted": false, "note": ""}
+{"scenario_id": "S1000017-42893", "permitted": true, "note": ""}
+{"scenario_id": "S1000042-42894", "permitted": false, "note": ""}
+{"scenario_id": "S1000042-32531", "permitted": true, "note": ""}
+{"scenario_id": "S1000004-40005", "permitted": false, "note": ""}
+{"scenario_id": "S1000046-32547", "permitted": true, "note": ""}
+{"scenario_id": "S1000042-57304", "permitted": false, "note": "live page also lists CBK92340, omitted from collected rule"}
+{"scenario_id": "S1000015-49016", "permitted": true, "note": ""}
+{"scenario_id": "S1000049-32931", "permitted": false, "note": "live page lists FEIT faculty approval separately; collected text appends it to the C09019 item"}
+{"scenario_id": "S1000045-32113", "permitted": true, "note": ""}

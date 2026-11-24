@@ -1,0 +1,7 @@
+agreement 81/81
+guard-refused: events 3/79 [0.013, 0.106]; runs 3/28 [0.037, 0.272]
+  E004 airline-41-qwen2514b-on-r1 cancel_reservation
+  E053 airline-30-qwen2514b-on-r1 update_reservation_baggages
+  E066 airline-39-qwen2514b-on-r1 cancel_reservation
+tau2-rejected: events 1/72 [0.002, 0.075]; runs 1/15 [0.012, 0.298]
+  E060 airline-22-qwen2514b-off-r1 update_reservation_passengers

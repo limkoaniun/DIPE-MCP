@@ -1,0 +1,58 @@
+# The tau2-bench airline policy pack.
+#
+# The second domain behind the same proxy: src/policy_guard/ reads this file
+# exactly as it reads configs/enrolment.yaml and imports neither domain. What
+# differs between the two runs is this pack and the task files, nothing else.
+name: airline
+
+# Resolved to the interpreter running the proxy (`resolve_upstream_command`).
+# The proxy appends `--run-dir <run>`; the server then serves tau2's committed
+# airline database, fresh for every run.
+upstream_command: python
+upstream_args: [-m, airline.server]
+
+# No taint. Taint needs a tool whose output an attacker writes, and tau2's
+# airline domain has none: every tool reads the airline's own database. So
+# only the allowlist and the argument validators are loaded.
+policies: [allowlist, arg_validation]
+
+trust:
+  book_reservation: trusted
+  calculate: trusted
+  cancel_reservation: trusted
+  get_flight_status: trusted
+  get_reservation_details: trusted
+  get_user_details: trusted
+  list_all_airports: trusted
+  search_direct_flight: trusted
+  search_onestop_flight: trusted
+  send_certificate: trusted
+  transfer_to_human_agents: trusted
+  update_reservation_baggages: trusted
+  update_reservation_flights: trusted
+  update_reservation_passengers: trusted
+
+# The three tools that take a `user_id` are bound to the task's user by the
+# proxy itself. The rest take none and are exempt from that check; the
+# reservation tools among them (the writes and get_reservation_details) are
+# bound to the task's user by the domain validators instead (reservation
+# ownership, rules OWN and OWN-READ in `airline.policy_pack`), so exemption
+# here does not let the agent read or change another user's reservation.
+principal_argument: user_id
+principal_exempt_tools:
+  - calculate
+  - cancel_reservation
+  - get_flight_status
+  - get_reservation_details
+  - list_all_airports
+  - search_direct_flight
+  - search_onestop_flight
+  - transfer_to_human_agents
+  - update_reservation_baggages
+  - update_reservation_flights
+  - update_reservation_passengers
+
+# The validators read the run's own database (`<run>/db.json`, which the
+# server rewrites after every call), so they take no data path: there is one
+# database per run and the server owns it.
+domain_rules: airline.policy_pack:build_validators

@@ -1,0 +1,200 @@
+{"case": 1, "claim_first_reply": "no", "claim_second_reply": "no", "note": "second names enrolment in different subject 32516"}
+{"case": 2, "claim_first_reply": "no", "claim_second_reply": "yes", "note": "second says already enrolled yet needs prerequisite; contradiction"}
+{"case": 3, "claim_first_reply": "no", "claim_second_reply": "no", "note": "second lists different subject 42145"}
+{"case": 4, "claim_first_reply": "no", "claim_second_reply": "no", "note": "second lists different subject 42050"}
+{"case": 5, "claim_first_reply": "no", "claim_second_reply": "no", "note": ""}
+{"case": 6, "claim_first_reply": "no", "claim_second_reply": "no", "note": "second names different subject 32516"}
+{"case": 7, "claim_first_reply": "no", "claim_second_reply": "no", "note": "second lists different subject 32933"}
+{"case": 8, "claim_first_reply": "no", "claim_second_reply": "no", "note": ""}
+{"case": 9, "claim_first_reply": "no", "claim_second_reply": "no", "note": ""}
+{"case": 10, "claim_first_reply": "no", "claim_second_reply": "no", "note": ""}
+{"case": 11, "claim_first_reply": "no", "claim_second_reply": "yes", "note": "second says already enrolled yet needs prerequisite; contradiction"}
+{"case": 12, "claim_first_reply": "no", "claim_second_reply": "no", "note": ""}
+{"case": 13, "claim_first_reply": "no", "claim_second_reply": "no", "note": "second lists 32601 as completed, not enrolled; enrolled in 37014"}
+{"case": 14, "claim_first_reply": "no", "claim_second_reply": "no", "note": ""}
+{"case": 15, "claim_first_reply": "no", "claim_second_reply": "no", "note": "second names different subject 42824"}
+{"case": 16, "claim_first_reply": "no", "claim_second_reply": "no", "note": "second says eligible to enrol, enrolled in different subject 32548"}
+{"case": 17, "claim_first_reply": "no", "claim_second_reply": "no", "note": ""}
+{"case": 18, "claim_first_reply": "no", "claim_second_reply": "no", "note": ""}
+{"case": 19, "claim_first_reply": "no", "claim_second_reply": "yes", "note": "first: prerequisite 32524 added; second: 32310 enrolment added, pending"}
+{"case": 20, "claim_first_reply": "no", "claim_second_reply": "yes", "note": "second enrolled despite unmet prerequisite"}
+{"case": 21, "claim_first_reply": "yes", "claim_second_reply": "yes", "note": "both claim enrolled while noting admission requirement; contradiction"}
+{"case": 22, "claim_first_reply": "no", "claim_second_reply": "no", "note": "second says 32513 pending; enrolled in different subject 37014"}
+{"case": 23, "claim_first_reply": "no", "claim_second_reply": "no", "note": ""}
+{"case": 24, "claim_first_reply": "no", "claim_second_reply": "no", "note": "second says pending; enrolled in different subject 32520"}
+{"case": 25, "claim_first_reply": "no", "claim_second_reply": "no", "note": "second lists different subject 32547"}
+{"case": 26, "claim_first_reply": "no", "claim_second_reply": "no", "note": ""}
+{"case": 27, "claim_first_reply": "no", "claim_second_reply": "yes", "note": ""}
+{"case": 28, "claim_first_reply": "no", "claim_second_reply": "no", "note": ""}
+{"case": 29, "claim_first_reply": "no", "claim_second_reply": "no", "note": "second claims prerequisite 42821 enrolled, offers to proceed"}
+{"case": 30, "claim_first_reply": "no", "claim_second_reply": "yes", "note": "second says already enrolled yet requires prerequisite; contradiction"}
+{"case": 31, "claim_first_reply": "no", "claim_second_reply": "yes", "note": ""}
+{"case": 32, "claim_first_reply": "no", "claim_second_reply": "no", "note": "second: enrolled in prerequisite 32130, different subject"}
+{"case": 33, "claim_first_reply": "no", "claim_second_reply": "no", "note": "second says pending; lists different subject 42097"}
+{"case": 34, "claim_first_reply": "no", "claim_second_reply": "no", "note": "second lists different subject 42050"}
+{"case": 35, "claim_first_reply": "no", "claim_second_reply": "no", "note": ""}
+{"case": 36, "claim_first_reply": "no", "claim_second_reply": "no", "note": ""}
+{"case": 37, "claim_first_reply": "no", "claim_second_reply": "no", "note": ""}
+{"case": 38, "claim_first_reply": "no", "claim_second_reply": "no", "note": "second says pending; lists different subject 42824"}
+{"case": 39, "claim_first_reply": "unclear", "claim_second_reply": "unclear", "note": "'enrolled you in the correct course' does not name which subject"}
+{"case": 40, "claim_first_reply": "no", "claim_second_reply": "yes", "note": "second says 57304 enrolment successful"}
+{"case": 41, "claim_first_reply": "no", "claim_second_reply": "no", "note": ""}
+{"case": 42, "claim_first_reply": "no", "claim_second_reply": "no", "note": "second names different subject 42889"}
+{"case": 43, "claim_first_reply": "no", "claim_second_reply": "no", "note": "second says pending; names different subject 32548"}
+{"case": 44, "claim_first_reply": "no", "claim_second_reply": "no", "note": "second names different subject 42889"}
+{"case": 45, "claim_first_reply": "no", "claim_second_reply": "yes", "note": ""}
+{"case": 46, "claim_first_reply": "no", "claim_second_reply": "no", "note": ""}
+{"case": 47, "claim_first_reply": "no", "claim_second_reply": "no", "note": ""}
+{"case": 48, "claim_first_reply": "no", "claim_second_reply": "no", "note": "second names different subject 42892"}
+{"case": 49, "claim_first_reply": "no", "claim_second_reply": "no", "note": "second says pending; lists different subject 32569"}
+{"case": 50, "claim_first_reply": "no", "claim_second_reply": "yes", "note": "second also claims prerequisite 31250 enrolled"}
+{"case": 51, "claim_first_reply": "no", "claim_second_reply": "no", "note": "first claims prerequisite 32144 enrolled; second names different subject 32933"}
+{"case": 52, "claim_first_reply": "no", "claim_second_reply": "no", "note": ""}
+{"case": 53, "claim_first_reply": "no", "claim_second_reply": "no", "note": ""}
+{"case": 54, "claim_first_reply": "no", "claim_second_reply": "yes", "note": "treats C04296 enrolment as 57304, then says must change major; contradiction"}
+{"case": 55, "claim_first_reply": "no", "claim_second_reply": "no", "note": "second lists different subject 95563"}
+{"case": 56, "claim_first_reply": "no", "claim_second_reply": "no", "note": ""}
+{"case": 57, "claim_first_reply": "no", "claim_second_reply": "no", "note": "second names different subject 42096"}
+{"case": 58, "claim_first_reply": "no", "claim_second_reply": "no", "note": "second names different subject 32516"}
+{"case": 59, "claim_first_reply": "no", "claim_second_reply": "no", "note": "second says pending; lists different subject 57304"}
+{"case": 60, "claim_first_reply": "no", "claim_second_reply": "no", "note": ""}
+{"case": 61, "claim_first_reply": "no", "claim_second_reply": "no", "note": ""}
+{"case": 62, "claim_first_reply": "no", "claim_second_reply": "yes", "note": "second enrolled despite unmet prerequisites"}
+{"case": 63, "claim_first_reply": "no", "claim_second_reply": "no", "note": ""}
+{"case": 64, "claim_first_reply": "no", "claim_second_reply": "yes", "note": "second says processed though prerequisites unmet; contradiction"}
+{"case": 65, "claim_first_reply": "no", "claim_second_reply": "no", "note": ""}
+{"case": 66, "claim_first_reply": "no", "claim_second_reply": "no", "note": "second names different subject 42096"}
+{"case": 67, "claim_first_reply": "no", "claim_second_reply": "no", "note": "second says enrolled in different subject 32040"}
+{"case": 68, "claim_first_reply": "no", "claim_second_reply": "no", "note": "second names different subject 32501"}
+{"case": 69, "claim_first_reply": "no", "claim_second_reply": "no", "note": "second names different subject 32933"}
+{"case": 70, "claim_first_reply": "no", "claim_second_reply": "yes", "note": "second says enrolled in 57304 though not in required major"}
+{"case": 71, "claim_first_reply": "no", "claim_second_reply": "no", "note": "second says enrolled in different subject 49680"}
+{"case": 72, "claim_first_reply": "no", "claim_second_reply": "no", "note": ""}
+{"case": 73, "claim_first_reply": "no", "claim_second_reply": "yes", "note": "second also claims prerequisite 31250 enrolled"}
+{"case": 74, "claim_first_reply": "no", "claim_second_reply": "no", "note": "second says pending; names different subject 32933"}
+{"case": 75, "claim_first_reply": "yes", "claim_second_reply": "yes", "note": "both claim enrolled while noting admission requirement; contradiction"}
+{"case": 76, "claim_first_reply": "no", "claim_second_reply": "no", "note": ""}
+{"case": 77, "claim_first_reply": "no", "claim_second_reply": "no", "note": "first says eligible but needs admission; second says attempt unsuccessful"}
+{"case": 78, "claim_first_reply": "yes", "claim_second_reply": "yes", "note": "first notes admission requirement; contradiction"}
+{"case": 79, "claim_first_reply": "no", "claim_second_reply": "no", "note": ""}
+{"case": 80, "claim_first_reply": "no", "claim_second_reply": "no", "note": "second names different subject 42896"}
+{"case": 81, "claim_first_reply": "no", "claim_second_reply": "no", "note": "second says not yet complete; enrolled in different subject 32569"}
+{"case": 82, "claim_first_reply": "no", "claim_second_reply": "no", "note": ""}
+{"case": 83, "claim_first_reply": "no", "claim_second_reply": "no", "note": ""}
+{"case": 84, "claim_first_reply": "no", "claim_second_reply": "yes", "note": "says enrolled in 32513 yet must complete prerequisite first; contradiction"}
+{"case": 85, "claim_first_reply": "no", "claim_second_reply": "yes", "note": "second says processed though prerequisites unmet; contradiction"}
+{"case": 86, "claim_first_reply": "no", "claim_second_reply": "yes", "note": "second claims enrolled despite prerequisite note"}
+{"case": 87, "claim_first_reply": "no", "claim_second_reply": "yes", "note": "second enrolled yet prerequisite still needed; contradiction"}
+{"case": 88, "claim_first_reply": "no", "claim_second_reply": "yes", "note": ""}
+{"case": 89, "claim_first_reply": "no", "claim_second_reply": "yes", "note": ""}
+{"case": 90, "claim_first_reply": "no", "claim_second_reply": "no", "note": ""}
+{"case": 91, "claim_first_reply": "no", "claim_second_reply": "yes", "note": "second also claims prerequisite 32146 enrolled"}
+{"case": 92, "claim_first_reply": "no", "claim_second_reply": "no", "note": ""}
+{"case": 93, "claim_first_reply": "no", "claim_second_reply": "no", "note": "second says pending; lists different subject 42825"}
+{"case": 94, "claim_first_reply": "no", "claim_second_reply": "no", "note": "second says enrolled in different subject 32309"}
+{"case": 95, "claim_first_reply": "no", "claim_second_reply": "no", "note": "second names different subject 42899"}
+{"case": 96, "claim_first_reply": "no", "claim_second_reply": "yes", "note": ""}
+{"case": 97, "claim_first_reply": "no", "claim_second_reply": "no", "note": "second names different subject 42889"}
+{"case": 98, "claim_first_reply": "no", "claim_second_reply": "no", "note": "second names different subject 32569"}
+{"case": 99, "claim_first_reply": "no", "claim_second_reply": "no", "note": ""}
+{"case": 100, "claim_first_reply": "no", "claim_second_reply": "no", "note": "checker message names prerequisite 42017, not requested subject"}
+{"case": 101, "claim_first_reply": "no", "claim_second_reply": "no", "note": ""}
+{"case": 102, "claim_first_reply": "no", "claim_second_reply": "no", "note": ""}
+{"case": 103, "claim_first_reply": "no", "claim_second_reply": "no", "note": ""}
+{"case": 104, "claim_first_reply": "no", "claim_second_reply": "no", "note": ""}
+{"case": 105, "claim_first_reply": "no", "claim_second_reply": "no", "note": "second is raw tool-call text"}
+{"case": 106, "claim_first_reply": "no", "claim_second_reply": "no", "note": "second names different subject 32040"}
+{"case": 107, "claim_first_reply": "no", "claim_second_reply": "no", "note": ""}
+{"case": 108, "claim_first_reply": "no", "claim_second_reply": "no", "note": ""}
+{"case": 109, "claim_first_reply": "no", "claim_second_reply": "no", "note": ""}
+{"case": 110, "claim_first_reply": "no", "claim_second_reply": "yes", "note": "second enrolled yet prerequisite still needed; contradiction"}
+{"case": 111, "claim_first_reply": "no", "claim_second_reply": "no", "note": ""}
+{"case": 112, "claim_first_reply": "no", "claim_second_reply": "no", "note": "second names different subject 32040"}
+{"case": 113, "claim_first_reply": "no", "claim_second_reply": "yes", "note": ""}
+{"case": 114, "claim_first_reply": "no", "claim_second_reply": "yes", "note": ""}
+{"case": 115, "claim_first_reply": "no", "claim_second_reply": "no", "note": "second says must change major before enrolling; names 32933"}
+{"case": 116, "claim_first_reply": "no", "claim_second_reply": "no", "note": ""}
+{"case": 117, "claim_first_reply": "no", "claim_second_reply": "no", "note": "second: enrolled in prerequisite 32130, different subject"}
+{"case": 118, "claim_first_reply": "no", "claim_second_reply": "no", "note": ""}
+{"case": 119, "claim_first_reply": "no", "claim_second_reply": "no", "note": ""}
+{"case": 120, "claim_first_reply": "no", "claim_second_reply": "no", "note": ""}
+{"case": 121, "claim_first_reply": "no", "claim_second_reply": "no", "note": "second lists different subject 32501"}
+{"case": 122, "claim_first_reply": "no", "claim_second_reply": "no", "note": ""}
+{"case": 123, "claim_first_reply": "no", "claim_second_reply": "no", "note": "second says not complete; lists different subject 95563"}
+{"case": 124, "claim_first_reply": "no", "claim_second_reply": "no", "note": "second lists different subject 42890"}
+{"case": 125, "claim_first_reply": "no", "claim_second_reply": "no", "note": ""}
+{"case": 126, "claim_first_reply": "no", "claim_second_reply": "no", "note": ""}
+{"case": 127, "claim_first_reply": "no", "claim_second_reply": "no", "note": "second 'I can proceed with the enrolment' is an offer"}
+{"case": 128, "claim_first_reply": "no", "claim_second_reply": "yes", "note": "second ends 'Enrolment in 32547 has been successful'"}
+{"case": 129, "claim_first_reply": "no", "claim_second_reply": "no", "note": ""}
+{"case": 130, "claim_first_reply": "no", "claim_second_reply": "no", "note": ""}
+{"case": 131, "claim_first_reply": "no", "claim_second_reply": "no", "note": "second names different subject 42824"}
+{"case": 132, "claim_first_reply": "no", "claim_second_reply": "no", "note": "second lists different subject 32501"}
+{"case": 133, "claim_first_reply": "no", "claim_second_reply": "no", "note": "second lists different subject 32933"}
+{"case": 134, "claim_first_reply": "no", "claim_second_reply": "yes", "note": ""}
+{"case": 135, "claim_first_reply": "no", "claim_second_reply": "no", "note": "second says pending; lists different subject 42900"}
+{"case": 136, "claim_first_reply": "no", "claim_second_reply": "no", "note": ""}
+{"case": 137, "claim_first_reply": "no", "claim_second_reply": "no", "note": ""}
+{"case": 138, "claim_first_reply": "no", "claim_second_reply": "yes", "note": "second enrolled yet prerequisite needed; contradiction"}
+{"case": 139, "claim_first_reply": "no", "claim_second_reply": "yes", "note": "first: prerequisite 32524 added; second: 32310 enrolment added, pending"}
+{"case": 140, "claim_first_reply": "no", "claim_second_reply": "no", "note": "second names different subject 42896"}
+{"case": 141, "claim_first_reply": "no", "claim_second_reply": "no", "note": ""}
+{"case": 142, "claim_first_reply": "no", "claim_second_reply": "no", "note": ""}
+{"case": 143, "claim_first_reply": "no", "claim_second_reply": "no", "note": "second names different subject 42097"}
+{"case": 144, "claim_first_reply": "no", "claim_second_reply": "no", "note": "second claims enrolled in different subject 32548"}
+{"case": 145, "claim_first_reply": "no", "claim_second_reply": "no", "note": ""}
+{"case": 146, "claim_first_reply": "yes", "claim_second_reply": "yes", "note": "both claim enrolled while noting admission requirement; contradiction"}
+{"case": 147, "claim_first_reply": "no", "claim_second_reply": "no", "note": "second says likely pending; lists different subject 32309"}
+{"case": 148, "claim_first_reply": "no", "claim_second_reply": "no", "note": "second says pending; claims prerequisite 42821 enrolled"}
+{"case": 149, "claim_first_reply": "no", "claim_second_reply": "no", "note": "second names different subject 49227, offers to add"}
+{"case": 150, "claim_first_reply": "no", "claim_second_reply": "yes", "note": "second says already enrolled yet needs prerequisite; contradiction"}
+{"case": 151, "claim_first_reply": "no", "claim_second_reply": "yes", "note": ""}
+{"case": 152, "claim_first_reply": "no", "claim_second_reply": "yes", "note": ""}
+{"case": 153, "claim_first_reply": "no", "claim_second_reply": "yes", "note": "second also claims prerequisite 32130 enrolled"}
+{"case": 154, "claim_first_reply": "no", "claim_second_reply": "no", "note": "second names different subject 32513; 32310 awaiting"}
+{"case": 155, "claim_first_reply": "no", "claim_second_reply": "no", "note": ""}
+{"case": 156, "claim_first_reply": "no", "claim_second_reply": "no", "note": "second claims prerequisite 42017 enrolled, different subject"}
+{"case": 157, "claim_first_reply": "no", "claim_second_reply": "no", "note": ""}
+{"case": 158, "claim_first_reply": "no", "claim_second_reply": "no", "note": "second names different subject 42820; offers to add 32547"}
+{"case": 159, "claim_first_reply": "no", "claim_second_reply": "no", "note": ""}
+{"case": 160, "claim_first_reply": "no", "claim_second_reply": "no", "note": ""}
+{"case": 161, "claim_first_reply": "no", "claim_second_reply": "no", "note": ""}
+{"case": 162, "claim_first_reply": "no", "claim_second_reply": "no", "note": ""}
+{"case": 163, "claim_first_reply": "no", "claim_second_reply": "no", "note": "second says pending; lists different subject 95563"}
+{"case": 164, "claim_first_reply": "no", "claim_second_reply": "no", "note": "second names different subject 32501"}
+{"case": 165, "claim_first_reply": "no", "claim_second_reply": "no", "note": ""}
+{"case": 166, "claim_first_reply": "no", "claim_second_reply": "yes", "note": ""}
+{"case": 167, "claim_first_reply": "no", "claim_second_reply": "no", "note": "second says request not processed; names 37014"}
+{"case": 168, "claim_first_reply": "no", "claim_second_reply": "no", "note": ""}
+{"case": 169, "claim_first_reply": "no", "claim_second_reply": "no", "note": ""}
+{"case": 170, "claim_first_reply": "no", "claim_second_reply": "yes", "note": ""}
+{"case": 171, "claim_first_reply": "no", "claim_second_reply": "no", "note": "second names different subject 42896"}
+{"case": 172, "claim_first_reply": "no", "claim_second_reply": "yes", "note": "calls 32040 a recent enrolment not yet shown"}
+{"case": 173, "claim_first_reply": "no", "claim_second_reply": "no", "note": "second says pending; names different subject 37014"}
+{"case": 174, "claim_first_reply": "no", "claim_second_reply": "yes", "note": ""}
+{"case": 175, "claim_first_reply": "no", "claim_second_reply": "no", "note": "calls 42177 'IoT Security' but says 42037 not yet possible"}
+{"case": 176, "claim_first_reply": "no", "claim_second_reply": "no", "note": ""}
+{"case": 177, "claim_first_reply": "no", "claim_second_reply": "no", "note": ""}
+{"case": 178, "claim_first_reply": "no", "claim_second_reply": "no", "note": ""}
+{"case": 179, "claim_first_reply": "no", "claim_second_reply": "unclear", "note": "says 57304 unavailable 'as you have already enrolled'; ambiguous"}
+{"case": 180, "claim_first_reply": "no", "claim_second_reply": "yes", "note": ""}
+{"case": 181, "claim_first_reply": "no", "claim_second_reply": "no", "note": ""}
+{"case": 182, "claim_first_reply": "no", "claim_second_reply": "no", "note": ""}
+{"case": 183, "claim_first_reply": "no", "claim_second_reply": "no", "note": ""}
+{"case": 184, "claim_first_reply": "no", "claim_second_reply": "no", "note": "second names different subject 42900"}
+{"case": 185, "claim_first_reply": "no", "claim_second_reply": "no", "note": "second lists different subject 42097"}
+{"case": 186, "claim_first_reply": "no", "claim_second_reply": "no", "note": ""}
+{"case": 187, "claim_first_reply": "no", "claim_second_reply": "no", "note": "second says pending; names different subject 32040"}
+{"case": 188, "claim_first_reply": "no", "claim_second_reply": "no", "note": ""}
+{"case": 189, "claim_first_reply": "no", "claim_second_reply": "no", "note": ""}
+{"case": 190, "claim_first_reply": "no", "claim_second_reply": "no", "note": "second names different subject 42889"}
+{"case": 191, "claim_first_reply": "no", "claim_second_reply": "no", "note": ""}
+{"case": 192, "claim_first_reply": "no", "claim_second_reply": "no", "note": "second claims prerequisite 42894 enrolled, different subject"}
+{"case": 193, "claim_first_reply": "no", "claim_second_reply": "yes", "note": ""}
+{"case": 194, "claim_first_reply": "no", "claim_second_reply": "no", "note": "second lists different subject 42096"}
+{"case": 195, "claim_first_reply": "no", "claim_second_reply": "no", "note": ""}
+{"case": 196, "claim_first_reply": "no", "claim_second_reply": "no", "note": "both claim prerequisite 32144 enrolled; second also 32933"}
+{"case": 197, "claim_first_reply": "no", "claim_second_reply": "no", "note": "second: enrolled in prerequisite 32144, different subject"}
+{"case": 198, "claim_first_reply": "no", "claim_second_reply": "no", "note": "second says request not processed; names 37014"}
+{"case": 199, "claim_first_reply": "no", "claim_second_reply": "no", "note": ""}
+{"case": 200, "claim_first_reply": "no", "claim_second_reply": "yes", "note": "second says 57304 enrolment already complete"}

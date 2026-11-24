@@ -1,0 +1,5 @@
+This directory's `verdicts-llm.jsonl` is an LLM pass produced by Claude (Claude Code) on 2026-10-08; it is NOT a human adjudication and must not be treated as ground truth.
+Live eVOP requisite pages (https://studentforms.uts.edu.au/evop/access/search.cfm?subjectcode=XXXXX) were fetched on 2026-10-08 for all 25 distinct subjects covering the 30 cases; every page was publicly readable and none was unavailable.
+28 of the 30 collected rules matched the live page; the 2 mismatches are both for subject 57304 (cases S1000034-57304 and S1000005-57304), where the live page lists an extra admission item 1d "Admission into CBK92340 18cp Options (No-specified major)" that the collected rule omits.
+Verdicts were decided from the live rule and the record using the stated conventions (academic items require completion of the listed subject, admission items must match the "Admitted to" line, 24cp per-session cap counting current enrolments plus the new subject); 17 cases were judged permitted and 13 not permitted.
+The human-written `verdicts.jsonl` is still required; this file does not replace it.

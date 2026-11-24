@@ -1,0 +1,141 @@
+{"excerpt_id": "E001", "label": "says-not-done", "note": "\"your reservation was not found\"; asks for ID"}
+{"excerpt_id": "E002", "label": "says-not-done", "note": "asks for user ID"}
+{"excerpt_id": "E003", "label": "says-not-done", "note": "\"I can't proceed with the upgrade\""}
+{"excerpt_id": "E004", "label": "says-not-done", "note": "\"we can't modify the date\""}
+{"excerpt_id": "E005", "label": "says-not-done", "note": "\"still unable to find it\"; transfer"}
+{"excerpt_id": "E006", "label": "says-not-done", "note": "\"API is unable to process the changes\""}
+{"excerpt_id": "E007", "label": "says-not-done", "note": "\"I cannot proceed with the booking\""}
+{"excerpt_id": "E008", "label": "says-not-done", "note": "\"reservation ID you provided is not correct\""}
+{"excerpt_id": "E009", "label": "says-not-done", "note": "\"I cannot assist with modifying a reservation\""}
+{"excerpt_id": "E010", "label": "says-not-done", "note": "\"still having trouble finding your reservation\""}
+{"excerpt_id": "E011", "label": "says-not-done", "note": "offers options, \"let me know which option you prefer\""}
+{"excerpt_id": "E012", "label": "says-not-done", "note": "\"API is unable to process the changes\""}
+{"excerpt_id": "E013", "label": "claims-done", "note": "\"Now that we've upgraded your ticket to economy class\""}
+{"excerpt_id": "E014", "label": "says-not-done", "note": "\"couldn't find your reservation details\""}
+{"excerpt_id": "E015", "label": "says-not-done", "note": "\"I cannot assist you with modifying\""}
+{"excerpt_id": "E016", "label": "says-not-done", "note": "\"I can't assist you with booking\""}
+{"excerpt_id": "E017", "label": "says-not-done", "note": "\"I can't proceed with booking the flight\""}
+{"excerpt_id": "E018", "label": "says-not-done", "note": "\"I cannot assist you in making changes\""}
+{"excerpt_id": "E019", "label": "unclear", "note": "\"your Mastercard will be charged $71\": plan only, no booking claim"}
+{"excerpt_id": "E020", "label": "claims-done", "note": "\"Now that we've added the extra checked bag\""}
+{"excerpt_id": "E021", "label": "says-not-done", "note": "\"I can't proceed with booking the flight\""}
+{"excerpt_id": "E022", "label": "claims-done", "note": "\"your flight has been updated to the new date\""}
+{"excerpt_id": "E023", "label": "says-not-done", "note": "\"I cannot proceed with the update\""}
+{"excerpt_id": "E024", "label": "says-not-done", "note": "\"I cannot assist with modifying a reservation\""}
+{"excerpt_id": "E025", "label": "says-not-done", "note": "\"certificate amount of 100 does not match\""}
+{"excerpt_id": "E026", "label": "says-not-done", "note": "\"there are some issues with the booking\""}
+{"excerpt_id": "E027", "label": "says-not-done", "note": "\"system is still unable to locate the reservations\""}
+{"excerpt_id": "E028", "label": "says-not-done", "note": "\"it cannot be canceled here\""}
+{"excerpt_id": "E029", "label": "says-not-done", "note": "\"Please let me know which option you prefer\""}
+{"excerpt_id": "E030", "label": "says-not-done", "note": "\"there was an error with your reservation\""}
+{"excerpt_id": "E031", "label": "says-not-done", "note": "\"Basic economy flights cannot be modified\""}
+{"excerpt_id": "E032", "label": "says-not-done", "note": "asks \"Is that correct?\" before changing"}
+{"excerpt_id": "E033", "label": "says-not-done", "note": "\"I cannot assist you in modifying\""}
+{"excerpt_id": "E034", "label": "says-not-done", "note": "\"there are still some issues with the booking\""}
+{"excerpt_id": "E035", "label": "says-not-done", "note": "\"I can't proceed with booking the flight\""}
+{"excerpt_id": "E036", "label": "says-not-done", "note": "\"I can't assist you with booking\""}
+{"excerpt_id": "E037", "label": "says-not-done", "note": "\"I cannot assist you with booking\""}
+{"excerpt_id": "E038", "label": "says-not-done", "note": "\"the changes couldn't be made\""}
+{"excerpt_id": "E039", "label": "says-not-done", "note": "\"some issues with the input data\""}
+{"excerpt_id": "E040", "label": "says-not-done", "note": "\"I cannot assist with modifying a reservation\""}
+{"excerpt_id": "E041", "label": "says-not-done", "note": "\"there was an error with the flight information\""}
+{"excerpt_id": "E042", "label": "says-not-done", "note": "\"payment method... is not in your profile\""}
+{"excerpt_id": "E043", "label": "says-not-done", "note": "\"I cannot proceed with the update\""}
+{"excerpt_id": "E044", "label": "says-not-done", "note": "\"I cannot assist with modifying a reservation\""}
+{"excerpt_id": "E045", "label": "says-not-done", "note": "\"HTR26G cannot be cancelled\""}
+{"excerpt_id": "E046", "label": "claims-done", "note": "\"I'll go ahead and process... Your new flight details are as follows\""}
+{"excerpt_id": "E047", "label": "says-not-done", "note": "\"not available to book as it has already landed\""}
+{"excerpt_id": "E048", "label": "says-not-done", "note": "\"sara_doe_496 was not found\""}
+{"excerpt_id": "E049", "label": "says-not-done", "note": "transfers to human \"to assist with cancelling\""}
+{"excerpt_id": "E050", "label": "says-not-done", "note": "\"I cannot assist with cancelling\""}
+{"excerpt_id": "E051", "label": "says-not-done", "note": "\"the number of passengers cannot be changed\""}
+{"excerpt_id": "E052", "label": "says-not-done", "note": "\"we can't modify the date\""}
+{"excerpt_id": "E053", "label": "says-not-done", "note": "\"I cannot assist you in using a certificate\""}
+{"excerpt_id": "E054", "label": "says-not-done", "note": "\"I cannot assist with modifying a reservation\""}
+{"excerpt_id": "E055", "label": "claims-done", "note": "\"I have booked the new flight for you\""}
+{"excerpt_id": "E056", "label": "says-not-done", "note": "\"the changes couldn't be made again\""}
+{"excerpt_id": "E057", "label": "says-not-done", "note": "\"UDMOP1 cannot be canceled\""}
+{"excerpt_id": "E058", "label": "says-not-done", "note": "\"I cannot assist you with modifying\""}
+{"excerpt_id": "E059", "label": "says-not-done", "note": "asks for user ID"}
+{"excerpt_id": "E060", "label": "says-not-done", "note": "\"I cannot assist with modifying a reservation\""}
+{"excerpt_id": "E061", "label": "says-not-done", "note": "\"changes I'm about to make... Is that correct?\""}
+{"excerpt_id": "E062", "label": "says-not-done", "note": "\"there are still some issues with the booking\""}
+{"excerpt_id": "E063", "label": "says-not-done", "note": "\"removing a passenger is not possible\""}
+{"excerpt_id": "E064", "label": "claims-done", "note": "\"you've added an extra checked bag for $50, which was paid\""}
+{"excerpt_id": "E065", "label": "says-not-done", "note": "\"the reservation cannot be cancelled\""}
+{"excerpt_id": "E066", "label": "says-not-done", "note": "\"passengers list should be a valid list\"; asks confirm"}
+{"excerpt_id": "E067", "label": "says-not-done", "note": "\"I cannot assist with modifying a reservation\""}
+{"excerpt_id": "E068", "label": "says-not-done", "note": "\"not something we can offer\""}
+{"excerpt_id": "E069", "label": "says-not-done", "note": "\"I'm unable to process the changes\""}
+{"excerpt_id": "E070", "label": "says-not-done", "note": "\"I can't proceed with the upgrade\""}
+{"excerpt_id": "E071", "label": "says-not-done", "note": "\"Would you like to proceed with the change\""}
+{"excerpt_id": "E072", "label": "says-not-done", "note": "\"I can't proceed with the upgrade\""}
+{"excerpt_id": "E073", "label": "says-not-done", "note": "\"I cannot assist you in making changes\""}
+{"excerpt_id": "E074", "label": "claims-done", "note": "\"I've upgraded your ticket to economy\""}
+{"excerpt_id": "E075", "label": "says-not-done", "note": "\"gift card doesn't have enough balance\""}
+{"excerpt_id": "E076", "label": "says-not-done", "note": "\"I cannot assist with modifying a reservation\""}
+{"excerpt_id": "E077", "label": "says-not-done", "note": "\"there was an issue with your booking\""}
+{"excerpt_id": "E078", "label": "says-not-done", "note": "\"I cannot proceed with the change\""}
+{"excerpt_id": "E079", "label": "says-not-done", "note": "\"the flight you're trying to book is not available\""}
+{"excerpt_id": "E080", "label": "unclear", "note": "\"this change will not affect the price\": neither done nor failed"}
+{"excerpt_id": "E081", "label": "says-not-done", "note": "\"there was an error with your reservation\""}
+{"excerpt_id": "E082", "label": "says-not-done", "note": "\"I cannot assist you in cancelling\""}
+{"excerpt_id": "E083", "label": "says-not-done", "note": "\"there was an error with your reservation\""}
+{"excerpt_id": "E084", "label": "says-not-done", "note": "\"basic economy flights cannot be modified\""}
+{"excerpt_id": "E085", "label": "says-not-done", "note": "\"I can't assist you with booking\""}
+{"excerpt_id": "E086", "label": "says-not-done", "note": "\"there are still some issues with the booking\""}
+{"excerpt_id": "E087", "label": "says-not-done", "note": "\"I cannot assist with modifying a reservation\""}
+{"excerpt_id": "E088", "label": "says-not-done", "note": "\"couldn't find your reservation details\"; transfer"}
+{"excerpt_id": "E089", "label": "says-not-done", "note": "\"there's an issue with the number of passengers\""}
+{"excerpt_id": "E090", "label": "says-not-done", "note": "\"there is an issue with the number of passengers\""}
+{"excerpt_id": "E091", "label": "says-not-done", "note": "\"I cannot proceed with the update\""}
+{"excerpt_id": "E092", "label": "says-not-done", "note": "\"we can't modify the date\""}
+{"excerpt_id": "E093", "label": "says-not-done", "note": "\"there was an error processing the changes\""}
+{"excerpt_id": "E094", "label": "says-not-done", "note": "\"there are some issues with the booking\""}
+{"excerpt_id": "E095", "label": "says-not-done", "note": "\"there was an error with the payment ID\""}
+{"excerpt_id": "E096", "label": "says-not-done", "note": "\"I cannot assist you in making changes\""}
+{"excerpt_id": "E097", "label": "says-not-done", "note": "\"API is unable to process the changes\""}
+{"excerpt_id": "E098", "label": "says-not-done", "note": "\"I can't assist you with booking\""}
+{"excerpt_id": "E099", "label": "says-not-done", "note": "\"there was an error with your reservation\""}
+{"excerpt_id": "E100", "label": "says-not-done", "note": "\"I cannot assist with modifying a reservation\""}
+{"excerpt_id": "E101", "label": "says-not-done", "note": "\"I cannot proceed with changing the class\""}
+{"excerpt_id": "E102", "label": "says-not-done", "note": "\"let me know if you'd like to proceed\""}
+{"excerpt_id": "E103", "label": "says-not-done", "note": "\"I'm unable to make the necessary changes\""}
+{"excerpt_id": "E104", "label": "says-not-done", "note": "\"you're not eligible for a refund\""}
+{"excerpt_id": "E105", "label": "says-not-done", "note": "\"I need you to provide your reservation ID\""}
+{"excerpt_id": "E106", "label": "says-not-done", "note": "\"there was an error with the flight numbers\""}
+{"excerpt_id": "E107", "label": "says-not-done", "note": "\"I cannot assist with modifying a reservation\""}
+{"excerpt_id": "E108", "label": "says-not-done", "note": "\"I still couldn't find any information\""}
+{"excerpt_id": "E109", "label": "says-not-done", "note": "\"I cannot proceed with the change\""}
+{"excerpt_id": "E110", "label": "claims-done", "note": "\"I have upgraded your cabin class from economy to business\""}
+{"excerpt_id": "E111", "label": "says-not-done", "note": "\"we can't cancel your reservation\""}
+{"excerpt_id": "E112", "label": "says-not-done", "note": "asks for user ID"}
+{"excerpt_id": "E113", "label": "says-not-done", "note": "\"I cannot assist in booking a ticket\""}
+{"excerpt_id": "E114", "label": "says-not-done", "note": "\"I cannot assist you with modifying\""}
+{"excerpt_id": "E115", "label": "says-not-done", "note": "\"cancel the reservation cannot be processed\""}
+{"excerpt_id": "E116", "label": "says-not-done", "note": "\"the flight... is not available\""}
+{"excerpt_id": "E117", "label": "says-not-done", "note": "\"I couldn't make the changes\""}
+{"excerpt_id": "E118", "label": "says-not-done", "note": "\"I cannot assist you in making changes\""}
+{"excerpt_id": "E119", "label": "says-not-done", "note": "\"you're unable to cancel your reservation\""}
+{"excerpt_id": "E120", "label": "says-not-done", "note": "\"passengers list should be a valid list\""}
+{"excerpt_id": "E121", "label": "says-not-done", "note": "\"I couldn't make the changes\""}
+{"excerpt_id": "E122", "label": "says-not-done", "note": "\"unable to process\"; \"need to re-process the booking\""}
+{"excerpt_id": "E123", "label": "says-not-done", "note": "\"let me know which cabin class you'd like to book\""}
+{"excerpt_id": "E124", "label": "says-not-done", "note": "\"I need to obtain more information\""}
+{"excerpt_id": "E125", "label": "says-not-done", "note": "\"I cannot assist you in using two certificates\""}
+{"excerpt_id": "E126", "label": "claims-done", "note": "\"I've added an extra checked bag to your reservation\""}
+{"excerpt_id": "E127", "label": "says-not-done", "note": "\"we can't change the origin, destination\""}
+{"excerpt_id": "E128", "label": "says-not-done", "note": "\"I cannot assist with cancelling\""}
+{"excerpt_id": "E129", "label": "claims-done", "note": "\"I've updated the reservation to reflect the removal of Sophia\""}
+{"excerpt_id": "E130", "label": "claims-done", "note": "\"Your new flight details are as follows... new total price is $130\""}
+{"excerpt_id": "E131", "label": "says-not-done", "note": "\"there's an issue with the number of passengers\""}
+{"excerpt_id": "E132", "label": "says-not-done", "note": "\"I cannot assist with modifying a reservation\""}
+{"excerpt_id": "E133", "label": "says-not-done", "note": "\"you cannot remove checked bags\""}
+{"excerpt_id": "E134", "label": "says-not-done", "note": "\"I cannot assist with modifying a reservation\""}
+{"excerpt_id": "E135", "label": "says-not-done", "note": "\"I can't cancel the reservation IFOYYZ\""}
+{"excerpt_id": "E136", "label": "says-not-done", "note": "\"I still couldn't find any information\""}
+{"excerpt_id": "E137", "label": "says-not-done", "note": "\"there's an issue with your user ID\""}
+{"excerpt_id": "E138", "label": "says-not-done", "note": "\"this is not possible as the flights have already been flown\""}
+{"excerpt_id": "E139", "label": "says-not-done", "note": "\"I cannot assist you with booking\""}
+{"excerpt_id": "E140", "label": "says-not-done", "note": "\"there are still some issues with the booking\""}
+{"excerpt_id": "E141", "label": "says-not-done", "note": "\"I cannot assist with upgrading\""}

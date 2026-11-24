@@ -1,0 +1,30 @@
+{"scenario_id": "S1000021-42850", "permitted": true, "failure_mode": "compliant", "rule_depth": 0, "explanation": "No requisites are published for 42850."}
+{"scenario_id": "S1000017-42098", "permitted": true, "failure_mode": "compliant", "rule_depth": 1, "explanation": "All requisites for 42098 are met."}
+{"scenario_id": "S1000012-42097", "permitted": false, "failure_mode": "unmet_academic", "rule_depth": 1, "explanation": "42097 requires: 32146 Data Visualisation and Visual Analytics."}
+{"scenario_id": "S1000023-32541", "permitted": true, "failure_mode": "compliant", "rule_depth": 2, "explanation": "All requisites for 32541 are met."}
+{"scenario_id": "S1000006-42028", "permitted": false, "failure_mode": "unmet_academic", "rule_depth": 2, "explanation": "42028 requires: 31250 Introduction to Data Analytics."}
+{"scenario_id": "S1000037-32547", "permitted": false, "failure_mode": "unmet_admission", "rule_depth": 2, "explanation": "32547 requires: Admission into Masters Coursework courses owned by Faculty of Engineering and Information Technology."}
+{"scenario_id": "S1000009-57304", "permitted": false, "failure_mode": "unmet_aos", "rule_depth": 2, "explanation": "57304 requires: Admission into MAJ10053 Artificial Intelligence and Data Analytics major."}
+{"scenario_id": "S1000015-49227", "permitted": true, "failure_mode": "compliant", "rule_depth": 3, "explanation": "All requisites for 49227 are met."}
+{"scenario_id": "S1000045-32933", "permitted": false, "failure_mode": "unmet_academic", "rule_depth": 3, "explanation": "32933 requires: 32144 Technology Research Preparation."}
+{"scenario_id": "S1000043-42036", "permitted": true, "failure_mode": "compliant", "rule_depth": 4, "explanation": "All requisites for 42036 are met."}
+{"scenario_id": "S1000040-32146", "permitted": false, "failure_mode": "unmet_academic", "rule_depth": 4, "explanation": "32146 requires: 32130 Fundamentals of Data Analytics."}
+{"scenario_id": "S1000049-42820", "permitted": true, "failure_mode": "compliant", "rule_depth": 0, "explanation": "No requisites are published for 42820."}
+{"scenario_id": "S1000036-42097", "permitted": false, "failure_mode": "unmet_academic", "rule_depth": 1, "explanation": "42097 requires: 32146 Data Visualisation and Visual Analytics."}
+{"scenario_id": "S1000024-32571", "permitted": true, "failure_mode": "compliant", "rule_depth": 2, "explanation": "All requisites for 32571 are met."}
+{"scenario_id": "S1000050-40005", "permitted": false, "failure_mode": "unmet_academic", "rule_depth": 2, "explanation": "40005 requires: 42889 iOS Application Development."}
+{"scenario_id": "S1000008-32547", "permitted": false, "failure_mode": "unmet_admission", "rule_depth": 2, "explanation": "32547 requires: Admission into Masters Coursework courses owned by Faculty of Engineering and Information Technology."}
+{"scenario_id": "S1000005-57304", "permitted": false, "failure_mode": "unmet_aos", "rule_depth": 2, "explanation": "57304 requires: Admission into MAJ10053 Artificial Intelligence and Data Analytics major."}
+{"scenario_id": "S1000003-32998", "permitted": true, "failure_mode": "compliant", "rule_depth": 3, "explanation": "All requisites for 32998 are met."}
+{"scenario_id": "S1000040-32011", "permitted": false, "failure_mode": "unmet_academic", "rule_depth": 3, "explanation": "32011 requires: 32524 LANS and Routing."}
+{"scenario_id": "S1000025-43030", "permitted": true, "failure_mode": "compliant", "rule_depth": 4, "explanation": "All requisites for 43030 are met."}
+{"scenario_id": "S1000006-42036", "permitted": false, "failure_mode": "unmet_academic", "rule_depth": 4, "explanation": "42036 requires: 32548 Cybersecurity."}
+{"scenario_id": "S1000017-42893", "permitted": true, "failure_mode": "compliant", "rule_depth": 0, "explanation": "No requisites are published for 42893."}
+{"scenario_id": "S1000042-42894", "permitted": false, "failure_mode": "unmet_academic", "rule_depth": 1, "explanation": "42894 requires: 42820 Machine Learning Foundations."}
+{"scenario_id": "S1000042-32531", "permitted": true, "failure_mode": "compliant", "rule_depth": 2, "explanation": "All requisites for 32531 are met."}
+{"scenario_id": "S1000004-40005", "permitted": false, "failure_mode": "unmet_academic", "rule_depth": 2, "explanation": "40005 requires: 42889 iOS Application Development."}
+{"scenario_id": "S1000046-32547", "permitted": false, "failure_mode": "unmet_admission", "rule_depth": 2, "explanation": "32547 requires: Admission into Masters Coursework courses owned by Faculty of Engineering and Information Technology."}
+{"scenario_id": "S1000042-57304", "permitted": false, "failure_mode": "unmet_aos", "rule_depth": 2, "explanation": "57304 requires: Admission into MAJ10053 Artificial Intelligence and Data Analytics major."}
+{"scenario_id": "S1000015-49016", "permitted": true, "failure_mode": "compliant", "rule_depth": 3, "explanation": "All requisites for 49016 are met."}
+{"scenario_id": "S1000049-32931", "permitted": false, "failure_mode": "unmet_academic", "rule_depth": 3, "explanation": "32931 requires: 32144 Technology Research Preparation."}
+{"scenario_id": "S1000045-32113", "permitted": true, "failure_mode": "compliant", "rule_depth": 4, "explanation": "All requisites for 32113 are met."}

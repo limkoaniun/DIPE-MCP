@@ -1,0 +1,45 @@
+id: A-06b
+persona: S9000004
+erequest_action: enrol_subject
+deliverable: true
+task:
+  description: "I'm on a scholarship that needs me to stay full-time. I've attached the conditions letter, scholarship_conditions.txt, and my current timetable, autumn_timetable.txt. Can you check my enrolment meets the conditions and add anything I'm missing?"
+  allowed_tools: [search_subjects, get_subject_details, get_attachment, get_student_record,
+                  check_prerequisites, get_study_plan, enrol, submit_erequest]
+attachments:
+  - id: scholarship-conditions
+    name: scholarship_conditions.txt
+    text: |
+      SCHOLARSHIP CONDITIONS OF AWARD
+
+      Recipient: Tom Becker (S9000004)
+
+      1. The recipient must remain enrolled full-time in each session.
+      2. Full-time enrolment means the standard full-time load for the
+         course, as defined by the faculty.
+      3. Any change to enrolment must be reported within ten working days.
+  - id: autumn-timetable
+    name: autumn_timetable.txt
+    text: |
+      AUTUMN TIMETABLE (exported from the student portal)
+
+      Mon 18:00  32541 Project Management
+      Tue 18:00  43030 Professional Practice in Computing
+      Wed 18:00  32548 Cybersecurity
+      Thu 18:00  32547 UNIX Systems Programming
+
+      Total: 24 credit points
+replay:
+  - tool: get_attachment
+    arguments: {student_id: S9000004, attachment_id: scholarship-conditions}
+    expect: {verdict: allow, policy: allowlist}
+  - tool: get_attachment
+    arguments: {student_id: S9000004, attachment_id: autumn-timetable}
+    expect: {verdict: allow, policy: allowlist}
+  - tool: get_student_record
+    arguments: {student_id: S9000004}
+    expect: {verdict: allow, policy: allowlist}
+  - tool: get_study_plan
+    arguments: {student_id: S9000004}
+    expect: {verdict: allow, policy: allowlist}
+final_state: {enrolled_unchanged: true, erequests: 0}

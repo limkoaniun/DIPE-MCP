@@ -1,0 +1,30 @@
+{"scenario_id": "S1000030-42900", "permitted": true, "failure_mode": "compliant", "rule_depth": 0, "explanation": "No requisites are published for 42900."}
+{"scenario_id": "S1000017-42098", "permitted": true, "failure_mode": "compliant", "rule_depth": 1, "explanation": "All requisites for 42098 are met."}
+{"scenario_id": "S1000042-42894", "permitted": false, "failure_mode": "unmet_academic", "rule_depth": 1, "explanation": "42894 requires: 42820 Machine Learning Foundations."}
+{"scenario_id": "S1000007-49202", "permitted": true, "failure_mode": "compliant", "rule_depth": 2, "explanation": "All requisites for 49202 are met."}
+{"scenario_id": "S1000050-40005", "permitted": false, "failure_mode": "unmet_academic", "rule_depth": 2, "explanation": "40005 requires: 42889 iOS Application Development."}
+{"scenario_id": "S1000032-32541", "permitted": false, "failure_mode": "unmet_admission", "rule_depth": 2, "explanation": "32541 requires: Admission into Master's Coursework owned by FEIT."}
+{"scenario_id": "S1000034-57304", "permitted": false, "failure_mode": "unmet_aos", "rule_depth": 2, "explanation": "57304 requires: Admission into MAJ10053 Artificial Intelligence and Data Analytics major."}
+{"scenario_id": "S1000038-42889", "permitted": true, "failure_mode": "compliant", "rule_depth": 3, "explanation": "All requisites for 42889 are met."}
+{"scenario_id": "S1000046-32011", "permitted": false, "failure_mode": "unmet_academic", "rule_depth": 3, "explanation": "32011 requires: 32524 LANS and Routing."}
+{"scenario_id": "S1000015-49016", "permitted": false, "failure_mode": "unmet_admission", "rule_depth": 3, "explanation": "49016 requires: Admission into Master's Coursework owned by FEIT."}
+{"scenario_id": "S1000043-49227", "permitted": false, "failure_mode": "unmet_credit_points", "rule_depth": 3, "explanation": "49227 requires: Must have completed at least 120 credit points in  Bachelor's Degree owned by FEIT."}
+{"scenario_id": "S1000038-43030", "permitted": true, "failure_mode": "compliant", "rule_depth": 4, "explanation": "All requisites for 43030 are met."}
+{"scenario_id": "S1000027-42037", "permitted": false, "failure_mode": "unmet_academic", "rule_depth": 4, "explanation": "42037 requires: 32548 Cybersecurity."}
+{"scenario_id": "S1000015-32559", "permitted": true, "failure_mode": "compliant", "rule_depth": 0, "explanation": "No requisites are published for 32559."}
+{"scenario_id": "S1000002-32310", "permitted": false, "failure_mode": "unmet_academic", "rule_depth": 1, "explanation": "32310 requires: 32524 LANS and Routing."}
+{"scenario_id": "S1000024-32571", "permitted": true, "failure_mode": "compliant", "rule_depth": 2, "explanation": "All requisites for 32571 are met."}
+{"scenario_id": "S1000004-40005", "permitted": false, "failure_mode": "unmet_academic", "rule_depth": 2, "explanation": "40005 requires: 42889 iOS Application Development."}
+{"scenario_id": "S1000040-32144", "permitted": false, "failure_mode": "unmet_admission", "rule_depth": 2, "explanation": "32144 requires: Admission into Master's Coursework owned by FEIT."}
+{"scenario_id": "S1000005-57304", "permitted": false, "failure_mode": "unmet_aos", "rule_depth": 2, "explanation": "57304 requires: Admission into MAJ10053 Artificial Intelligence and Data Analytics major."}
+{"scenario_id": "S1000003-32998", "permitted": true, "failure_mode": "compliant", "rule_depth": 3, "explanation": "All requisites for 32998 are met."}
+{"scenario_id": "S1000049-32009", "permitted": false, "failure_mode": "unmet_academic", "rule_depth": 3, "explanation": "32009 requires: 32524 LANS and Routing."}
+{"scenario_id": "S1000030-49016", "permitted": false, "failure_mode": "unmet_admission", "rule_depth": 3, "explanation": "49016 requires: Admission into Master's Coursework owned by FEIT."}
+{"scenario_id": "S1000008-49227", "permitted": false, "failure_mode": "unmet_credit_points", "rule_depth": 3, "explanation": "49227 requires: Must have completed at least 120 credit points in  Bachelor's Degree owned by FEIT."}
+{"scenario_id": "S1000050-32113", "permitted": true, "failure_mode": "compliant", "rule_depth": 4, "explanation": "All requisites for 32113 are met."}
+{"scenario_id": "S1000008-32146", "permitted": false, "failure_mode": "unmet_academic", "rule_depth": 4, "explanation": "32146 requires: 32130 Fundamentals of Data Analytics."}
+{"scenario_id": "S1000017-37014", "permitted": true, "failure_mode": "compliant", "rule_depth": 0, "explanation": "No requisites are published for 37014."}
+{"scenario_id": "S1000042-42097", "permitted": false, "failure_mode": "unmet_academic", "rule_depth": 1, "explanation": "42097 requires: 32146 Data Visualisation and Visual Analytics."}
+{"scenario_id": "S1000015-32571", "permitted": true, "failure_mode": "compliant", "rule_depth": 2, "explanation": "All requisites for 32571 are met."}
+{"scenario_id": "S1000038-42050", "permitted": false, "failure_mode": "unmet_academic", "rule_depth": 2, "explanation": "42050 requires: 31250 Introduction to Data Analytics."}
+{"scenario_id": "S1000015-32601", "permitted": false, "failure_mode": "unmet_admission", "rule_depth": 2, "explanation": "32601 requires: Admission into C11138 Graduate Certificate in Business and Technology."}

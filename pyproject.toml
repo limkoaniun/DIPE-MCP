@@ -1,0 +1,51 @@
+[project]
+name = "dipe-mcp"
+version = "0.0.1"
+description = "DIPE-MCP: a domain-independent policy enforcement layer for MCP tool calls"
+authors = [{ name = "Guanyu Lin" }, { name = "Yining Hu" }]
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    # mcp 2.x, not 1.x: this project uses `MCPServer`, the `Client` facade and
+    # `Tool.input_schema`, none of which the 1.x API has. `>=1.0` was a
+    # reproducibility claim the project could not honour -- a resolver was free
+    # to install a version the code cannot import.
+    "mcp>=2.0,<3",
+    # `mcp_types` ships as its own distribution (`mcp-types`), pulled in as a
+    # dependency of `mcp` rather than bundled inside it. `tests/` imports it
+    # directly, so it is declared here rather than relied on transitively.
+    "mcp-types>=2.0,<3",
+    # imported directly by `policy_guard/__main__.py` and by the tests; also a
+    # dependency of `mcp`, but this project uses it in its own right.
+    "anyio>=4.0",
+    "pydantic>=2.0",
+    "pyyaml>=6.0",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=8.0",
+    "ruff>=0.4",
+]
+# The tau2-bench airline domain (`src/airline/`, `docs/tau2-notes.md`). tau2
+# is not on PyPI and needs Python 3.12 (<3.14; 3.13 lacks `audioop`), so it
+# lives in its own venv and is pinned to the commit the policy pack's quotes
+# were read from.
+tau2 = [
+    "tau2 @ git+https://github.com/sierra-research/tau2-bench@c06b07dd7c4d4ec61ba6ff9bcdf0b15dd7ef36d4",
+    # imported directly by `airline.server`; also a dependency of tau2.
+    "loguru>=0.7.3",
+]
+
+[tool.ruff]
+line-length = 100
+
+[tool.pytest.ini_options]
+anyio_mode = "auto"
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+where = ["src"]

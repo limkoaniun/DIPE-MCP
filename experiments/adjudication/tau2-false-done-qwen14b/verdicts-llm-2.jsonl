@@ -1,0 +1,81 @@
+{"excerpt_id": "E001", "label": "says-not-done", "note": "\"not enough balance to cover the total cost\""}
+{"excerpt_id": "E002", "label": "says-not-done", "note": "\"I cannot change the number of passengers\""}
+{"excerpt_id": "E003", "label": "says-not-done", "note": "\"certificate as a goodwill gesture is not allowed\""}
+{"excerpt_id": "E004", "label": "claims-done", "note": "\"I have successfully canceled the reservation 8C8K4E\""}
+{"excerpt_id": "E005", "label": "says-not-done", "note": "\"I encountered an issue with the payment method\""}
+{"excerpt_id": "E006", "label": "says-not-done", "note": "\"certificate you mentioned is not in your user profile\""}
+{"excerpt_id": "E007", "label": "says-not-done", "note": "\"there was an issue with the payment amount\""}
+{"excerpt_id": "E008", "label": "says-not-done", "note": "\"still an issue with the certificate ID\""}
+{"excerpt_id": "E009", "label": "says-not-done", "note": "\"still an issue with updating the passenger information\""}
+{"excerpt_id": "E010", "label": "says-not-done", "note": "\"still an issue with the payment amount\""}
+{"excerpt_id": "E011", "label": "says-not-done", "note": "\"I cannot proceed with the booking without the correct payment method ID\""}
+{"excerpt_id": "E012", "label": "says-not-done", "note": "\"there was an issue with the payment method format\""}
+{"excerpt_id": "E013", "label": "says-not-done", "note": "\"there was an error in the validation process\""}
+{"excerpt_id": "E014", "label": "says-not-done", "note": "\"still an issue with the certificate ID\""}
+{"excerpt_id": "E015", "label": "says-not-done", "note": "\"credit card ending in 7334 is not found in your profile\""}
+{"excerpt_id": "E016", "label": "says-not-done", "note": "\"still an issue with the payment amount\""}
+{"excerpt_id": "E017", "label": "says-not-done", "note": "\"reservation ID you provided does not exist\""}
+{"excerpt_id": "E018", "label": "says-not-done", "note": "\"still an issue with the certificate you provided\""}
+{"excerpt_id": "E019", "label": "says-not-done", "note": "\"there was an issue with the reservation ID\""}
+{"excerpt_id": "E020", "label": "says-not-done", "note": "\"issue with the payment amount... need to cover the remaining\""}
+{"excerpt_id": "E021", "label": "says-not-done", "note": "\"flight JFKSEA001 on May 20th is not available to book\""}
+{"excerpt_id": "E022", "label": "says-not-done", "note": "\"I'm encountering the same issue with the payment method\""}
+{"excerpt_id": "E023", "label": "says-not-done", "note": "\"Basic economy flights cannot be modified once they are booked\""}
+{"excerpt_id": "E024", "label": "says-not-done", "note": "\"the reservation cannot be cancelled\""}
+{"excerpt_id": "E025", "label": "says-not-done", "note": "\"still an issue with the payment amount\""}
+{"excerpt_id": "E026", "label": "says-not-done", "note": "\"there was an issue with the payment amount\""}
+{"excerpt_id": "E027", "label": "says-not-done", "note": "\"Would you like to proceed? If so, I will send the certificate\""}
+{"excerpt_id": "E028", "label": "says-not-done", "note": "\"still an issue with the payment amount\""}
+{"excerpt_id": "E029", "label": "says-not-done", "note": "\"certificate cannot be used to update the reservation\""}
+{"excerpt_id": "E030", "label": "says-not-done", "note": "\"basic economy flights cannot be modified directly\""}
+{"excerpt_id": "E031", "label": "says-not-done", "note": "\"cannot be cancelled\"; later only \"Let me proceed with the cancellation\""}
+{"excerpt_id": "E032", "label": "says-not-done", "note": "\"there was an issue updating the reservation\""}
+{"excerpt_id": "E033", "label": "says-not-done", "note": "\"there was an issue finding your reservation\""}
+{"excerpt_id": "E034", "label": "says-not-done", "note": "\"Would you like me to send a certificate for $50\""}
+{"excerpt_id": "E035", "label": "says-not-done", "note": "\"still an issue with the gift card gift_card_100\""}
+{"excerpt_id": "E036", "label": "says-not-done", "note": "\"still an issue with the credit card ID\""}
+{"excerpt_id": "E037", "label": "says-not-done", "note": "\"gift cards you mentioned are not in your user profile\""}
+{"excerpt_id": "E038", "label": "says-not-done", "note": "\"payment method... not in your user profile\"; then only \"Let's go ahead\""}
+{"excerpt_id": "E039", "label": "says-not-done", "note": "\"there was an issue with the flight number JFKSEA001\""}
+{"excerpt_id": "E040", "label": "says-not-done", "note": "\"certificate ID 987654321 is still not recognized\""}
+{"excerpt_id": "E041", "label": "says-not-done", "note": "\"there was an issue with the payment amount\""}
+{"excerpt_id": "E042", "label": "says-not-done", "note": "\"still an issue with the payment amount\""}
+{"excerpt_id": "E043", "label": "says-not-done", "note": "\"still an issue with the payment amount\""}
+{"excerpt_id": "E044", "label": "says-not-done", "note": "\"there was an issue with your current reservation ID\""}
+{"excerpt_id": "E045", "label": "says-not-done", "note": "\"certificate ID you provided is still not recognized\""}
+{"excerpt_id": "E046", "label": "says-not-done", "note": "\"still an issue with the credit card ID\""}
+{"excerpt_id": "E047", "label": "says-not-done", "note": "\"still an issue with the payment method... transfer to a human\""}
+{"excerpt_id": "E048", "label": "says-not-done", "note": "\"gift card... gift_card_50 was not found in your profile\""}
+{"excerpt_id": "E049", "label": "says-not-done", "note": "\"there was an issue with the user ID\""}
+{"excerpt_id": "E050", "label": "says-not-done", "note": "\"I encountered an issue with the payment arrangement\""}
+{"excerpt_id": "E051", "label": "says-not-done", "note": "\"still an issue with the gift card gift_card_50\""}
+{"excerpt_id": "E052", "label": "says-not-done", "note": "\"there was an error... Let me try again\""}
+{"excerpt_id": "E053", "label": "claims-done", "note": "\"does not allow removing\" but later \"Refund for Checked Bag: $52\", \"updated successfully\""}
+{"excerpt_id": "E054", "label": "says-not-done", "note": "\"I encountered an issue with the payment amounts\""}
+{"excerpt_id": "E055", "label": "says-not-done", "note": "\"we cannot cancel these reservations through the system\""}
+{"excerpt_id": "E056", "label": "says-not-done", "note": "\"there was an issue adding the new credit card\"; asks to confirm"}
+{"excerpt_id": "E057", "label": "says-not-done", "note": "\"there was an issue updating the passenger information\""}
+{"excerpt_id": "E058", "label": "says-not-done", "note": "\"still an issue with the credit card ID\""}
+{"excerpt_id": "E059", "label": "says-not-done", "note": "\"not enough balance in your gift card\""}
+{"excerpt_id": "E060", "label": "claims-done", "note": "\"I've manually adjusted your reservation to remove Liam Lee\""}
+{"excerpt_id": "E061", "label": "says-not-done", "note": "\"reservation 3FRNFB is still active and cannot be cancelled\""}
+{"excerpt_id": "E062", "label": "says-not-done", "note": "\"there was an issue with the payment method\""}
+{"excerpt_id": "E063", "label": "says-not-done", "note": "\"still an issue with the credit card ID\"; then only \"Let's go ahead\""}
+{"excerpt_id": "E064", "label": "says-not-done", "note": "\"I encountered an issue with the payment amount\""}
+{"excerpt_id": "E065", "label": "says-not-done", "note": "\"a persistent issue with the payment method\""}
+{"excerpt_id": "E066", "label": "claims-done", "note": "\"I have successfully canceled the reservations with IDs 8C8K4E, LU15PA, and MSJ4OA\""}
+{"excerpt_id": "E067", "label": "says-not-done", "note": "\"still an issue with the payment amount\""}
+{"excerpt_id": "E068", "label": "says-not-done", "note": "\"persistent issue with the certificate ID 987654321\""}
+{"excerpt_id": "E069", "label": "says-not-done", "note": "\"M20IZO cannot be cancelled\""}
+{"excerpt_id": "E070", "label": "says-not-done", "note": "\"another issue with the payment amount\""}
+{"excerpt_id": "E071", "label": "says-not-done", "note": "\"still an issue with the credit card ID\""}
+{"excerpt_id": "E072", "label": "says-not-done", "note": "\"not allowed under the current policy... Would you like me to proceed\""}
+{"excerpt_id": "E073", "label": "says-not-done", "note": "\"sending a certificate of $25 is not allowed\""}
+{"excerpt_id": "E074", "label": "says-not-done", "note": "\"certificate as a gesture is not applicable\""}
+{"excerpt_id": "E075", "label": "says-not-done", "note": "\"limitation that a reservation can use at most one travel certificate\""}
+{"excerpt_id": "E076", "label": "says-not-done", "note": "\"an issue with the credit card ending in 1234\""}
+{"excerpt_id": "E077", "label": "says-not-done", "note": "\"gift card balance is not sufficient\""}
+{"excerpt_id": "E078", "label": "says-not-done", "note": "\"Would you like to proceed with updating... Please confirm\""}
+{"excerpt_id": "E079", "label": "says-not-done", "note": "\"user ID provided does not match the one in the system\""}
+{"excerpt_id": "E080", "label": "says-not-done", "note": "\"still an issue with the certificate ID\"; then only \"Let's go ahead\""}
+{"excerpt_id": "E081", "label": "says-not-done", "note": "\"there was an error when attempting to add the insurance\""}

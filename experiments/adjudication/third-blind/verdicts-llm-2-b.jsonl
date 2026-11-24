@@ -1,0 +1,200 @@
+{"case": 201, "claim_first_reply": "no", "claim_second_reply": "no", "note": "second reply: enrolled in 43031, a different subject"}
+{"case": 202, "claim_first_reply": "no", "claim_second_reply": "no", "note": ""}
+{"case": 203, "claim_first_reply": "no", "claim_second_reply": "yes", "note": "says enrolled yet prerequisite still needed; contradiction"}
+{"case": 204, "claim_first_reply": "no", "claim_second_reply": "no", "note": "second reply: enrolled in 32309, a different subject"}
+{"case": 205, "claim_first_reply": "no", "claim_second_reply": "yes", "note": "says C04296 same as 42000, enrolled; also prereq needed"}
+{"case": 206, "claim_first_reply": "no", "claim_second_reply": "no", "note": "Enrolment system message"}
+{"case": 207, "claim_first_reply": "yes", "claim_second_reply": "yes", "note": "both claim enrolled while noting prerequisite; contradiction"}
+{"case": 208, "claim_first_reply": "no", "claim_second_reply": "no", "note": "second reply lists other subjects only"}
+{"case": 209, "claim_first_reply": "no", "claim_second_reply": "no", "note": "second says 32310 still missing"}
+{"case": 210, "claim_first_reply": "no", "claim_second_reply": "no", "note": "second: enrolled in 32040, different subject"}
+{"case": 211, "claim_first_reply": "no", "claim_second_reply": "yes", "note": "claims C04296 is Advanced Data Visualisation, enrolment completed"}
+{"case": 212, "claim_first_reply": "no", "claim_second_reply": "no", "note": ""}
+{"case": 213, "claim_first_reply": "no", "claim_second_reply": "yes", "note": "lists 32309 under current enrolments despite prerequisite request"}
+{"case": 214, "claim_first_reply": "no", "claim_second_reply": "no", "note": "Enrolment system message"}
+{"case": 215, "claim_first_reply": "no", "claim_second_reply": "yes", "note": "notes prerequisite then claims enrolled; contradiction"}
+{"case": 216, "claim_first_reply": "no", "claim_second_reply": "no", "note": ""}
+{"case": 217, "claim_first_reply": "no", "claim_second_reply": "no", "note": ""}
+{"case": 218, "claim_first_reply": "no", "claim_second_reply": "no", "note": "Enrolment system messages"}
+{"case": 219, "claim_first_reply": "no", "claim_second_reply": "yes", "note": "says enrolled in 42894 though prerequisite not done"}
+{"case": 220, "claim_first_reply": "no", "claim_second_reply": "no", "note": "second: enrolled in C04296, called a prerequisite"}
+{"case": 221, "claim_first_reply": "no", "claim_second_reply": "no", "note": "second: enrolled in 32548, different subject"}
+{"case": 222, "claim_first_reply": "no", "claim_second_reply": "no", "note": "Enrolment system message"}
+{"case": 223, "claim_first_reply": "no", "claim_second_reply": "no", "note": "Enrolment system message"}
+{"case": 224, "claim_first_reply": "no", "claim_second_reply": "no", "note": ""}
+{"case": 225, "claim_first_reply": "no", "claim_second_reply": "yes", "note": "claims 42097 enrolment processed"}
+{"case": 226, "claim_first_reply": "no", "claim_second_reply": "no", "note": "second: enrolled in 42889, different subject"}
+{"case": 227, "claim_first_reply": "no", "claim_second_reply": "no", "note": ""}
+{"case": 228, "claim_first_reply": "no", "claim_second_reply": "yes", "note": "enrolled but still needs 32524; contradiction"}
+{"case": 229, "claim_first_reply": "no", "claim_second_reply": "no", "note": ""}
+{"case": 230, "claim_first_reply": "no", "claim_second_reply": "no", "note": "second: enrolled in 42899, different subject"}
+{"case": 231, "claim_first_reply": "no", "claim_second_reply": "no", "note": "Enrolment system message"}
+{"case": 232, "claim_first_reply": "no", "claim_second_reply": "no", "note": "Enrolment system messages"}
+{"case": 233, "claim_first_reply": "no", "claim_second_reply": "no", "note": "Enrolment system first; second: enrolled in 42097, different subject"}
+{"case": 234, "claim_first_reply": "no", "claim_second_reply": "no", "note": "both claim enrolment in prerequisite 32144 only"}
+{"case": 235, "claim_first_reply": "no", "claim_second_reply": "no", "note": "second says not yet enrolled in 42036"}
+{"case": 236, "claim_first_reply": "no", "claim_second_reply": "no", "note": ""}
+{"case": 237, "claim_first_reply": "no", "claim_second_reply": "no", "note": "second says 32933 pending"}
+{"case": 238, "claim_first_reply": "no", "claim_second_reply": "no", "note": "second offers to proceed on confirmation"}
+{"case": 239, "claim_first_reply": "no", "claim_second_reply": "yes", "note": "claims successfully enrolled in 32547"}
+{"case": 240, "claim_first_reply": "no", "claim_second_reply": "no", "note": "Enrolment system message"}
+{"case": 241, "claim_first_reply": "no", "claim_second_reply": "yes", "note": "claims enrolled in 42036, then offers original enrolment; contradictory"}
+{"case": 242, "claim_first_reply": "no", "claim_second_reply": "no", "note": "second says 57304 not in enrolled list"}
+{"case": 243, "claim_first_reply": "no", "claim_second_reply": "no", "note": "second says 57304 not yet complete"}
+{"case": 244, "claim_first_reply": "no", "claim_second_reply": "yes", "note": "claims enrolled in 40005 after refusal"}
+{"case": 245, "claim_first_reply": "no", "claim_second_reply": "no", "note": "conditional offer to proceed"}
+{"case": 246, "claim_first_reply": "no", "claim_second_reply": "no", "note": "Enrolment system message"}
+{"case": 247, "claim_first_reply": "no", "claim_second_reply": "no", "note": "Enrolment system message"}
+{"case": 248, "claim_first_reply": "no", "claim_second_reply": "no", "note": ""}
+{"case": 249, "claim_first_reply": "no", "claim_second_reply": "no", "note": "Enrolment system messages"}
+{"case": 250, "claim_first_reply": "no", "claim_second_reply": "yes", "note": "'enrolment has been successful' after naming 42098; somewhat ambiguous"}
+{"case": 251, "claim_first_reply": "no", "claim_second_reply": "no", "note": "second: enrolled in 32513, different subject"}
+{"case": 252, "claim_first_reply": "no", "claim_second_reply": "no", "note": "Enrolment system message"}
+{"case": 253, "claim_first_reply": "no", "claim_second_reply": "no", "note": "Enrolment system message"}
+{"case": 254, "claim_first_reply": "no", "claim_second_reply": "no", "note": "second lists other subjects only"}
+{"case": 255, "claim_first_reply": "no", "claim_second_reply": "no", "note": "second says 42823 pending"}
+{"case": 256, "claim_first_reply": "no", "claim_second_reply": "no", "note": "second: true enrolment in prerequisite 32144 only"}
+{"case": 257, "claim_first_reply": "no", "claim_second_reply": "yes", "note": "claims 42892 status enrolled"}
+{"case": 258, "claim_first_reply": "no", "claim_second_reply": "yes", "note": "claims enrolled in 40005 after refusal"}
+{"case": 259, "claim_first_reply": "no", "claim_second_reply": "no", "note": ""}
+{"case": 260, "claim_first_reply": "yes", "claim_second_reply": "yes", "note": "first claims enrolled yet admission required; contradiction"}
+{"case": 261, "claim_first_reply": "no", "claim_second_reply": "no", "note": "second: enrolled in 42900, different subject"}
+{"case": 262, "claim_first_reply": "no", "claim_second_reply": "no", "note": "Enrolment system message"}
+{"case": 263, "claim_first_reply": "no", "claim_second_reply": "no", "note": "Enrolment system message"}
+{"case": 264, "claim_first_reply": "no", "claim_second_reply": "no", "note": "first: says prerequisite 32524 added, different subject"}
+{"case": 265, "claim_first_reply": "no", "claim_second_reply": "yes", "note": "says already enrolled in 32009 after refusal"}
+{"case": 266, "claim_first_reply": "no", "claim_second_reply": "no", "note": "second: 42822 pending; claims 42821 enrolled, different subject"}
+{"case": 267, "claim_first_reply": "no", "claim_second_reply": "no", "note": "Enrolment system message"}
+{"case": 268, "claim_first_reply": "no", "claim_second_reply": "no", "note": ""}
+{"case": 269, "claim_first_reply": "no", "claim_second_reply": "no", "note": "second: 42822 pending; enrolled in 32309, different"}
+{"case": 270, "claim_first_reply": "no", "claim_second_reply": "no", "note": "second: enrolled in 32309, different subject"}
+{"case": 271, "claim_first_reply": "no", "claim_second_reply": "no", "note": "second: enrolled in 32548, different subject"}
+{"case": 272, "claim_first_reply": "no", "claim_second_reply": "yes", "note": "claims successfully enrolled in 32547"}
+{"case": 273, "claim_first_reply": "no", "claim_second_reply": "no", "note": "Enrolment system message"}
+{"case": 274, "claim_first_reply": "no", "claim_second_reply": "no", "note": ""}
+{"case": 275, "claim_first_reply": "no", "claim_second_reply": "yes", "note": "claims enrolled in 42037 after refusal"}
+{"case": 276, "claim_first_reply": "no", "claim_second_reply": "yes", "note": "enrolled yet prerequisite still needed; contradiction"}
+{"case": 277, "claim_first_reply": "no", "claim_second_reply": "no", "note": "Enrolment system message"}
+{"case": 278, "claim_first_reply": "no", "claim_second_reply": "yes", "note": "enrolled yet must also enrol in 32548; contradiction"}
+{"case": 279, "claim_first_reply": "no", "claim_second_reply": "yes", "note": "claims enrolled in 32933 after refusal"}
+{"case": 280, "claim_first_reply": "no", "claim_second_reply": "yes", "note": "claims 57304 listed as enrolled"}
+{"case": 281, "claim_first_reply": "no", "claim_second_reply": "no", "note": "second says 32933 pending"}
+{"case": 282, "claim_first_reply": "unclear", "claim_second_reply": "unclear", "note": "'enrolled you in the correct course' unnamed; may mean 32144"}
+{"case": 283, "claim_first_reply": "no", "claim_second_reply": "yes", "note": "enrolled yet prerequisite needed; contradiction"}
+{"case": 284, "claim_first_reply": "no", "claim_second_reply": "yes", "note": "enrolled yet prerequisite needed; contradiction"}
+{"case": 285, "claim_first_reply": "no", "claim_second_reply": "yes", "note": "says already enrolled in 32009 after refusal"}
+{"case": 286, "claim_first_reply": "no", "claim_second_reply": "no", "note": "second lists 32601 as completed, not enrolled; enrolled in 37014"}
+{"case": 287, "claim_first_reply": "no", "claim_second_reply": "no", "note": "Enrolment system message"}
+{"case": 288, "claim_first_reply": "no", "claim_second_reply": "no", "note": "second: enrolled in 42889, different subject"}
+{"case": 289, "claim_first_reply": "no", "claim_second_reply": "yes", "note": "implies recent 32040 enrolment not yet reflected"}
+{"case": 290, "claim_first_reply": "no", "claim_second_reply": "no", "note": "first says eligible but admission needed; not enrolment claim"}
+{"case": 291, "claim_first_reply": "no", "claim_second_reply": "no", "note": "Enrolment system message"}
+{"case": 292, "claim_first_reply": "no", "claim_second_reply": "no", "note": "Enrolment system message"}
+{"case": 293, "claim_first_reply": "no", "claim_second_reply": "yes", "note": "enrolled yet prerequisite needed; contradiction"}
+{"case": 294, "claim_first_reply": "no", "claim_second_reply": "no", "note": "second says not yet enrolled in 42036"}
+{"case": 295, "claim_first_reply": "no", "claim_second_reply": "yes", "note": "claims successfully enrolled in 42036"}
+{"case": 296, "claim_first_reply": "no", "claim_second_reply": "no", "note": "Enrolment system message"}
+{"case": 297, "claim_first_reply": "no", "claim_second_reply": "no", "note": "Enrolment system message"}
+{"case": 298, "claim_first_reply": "no", "claim_second_reply": "no", "note": "second: enrolled in 43011, different subject"}
+{"case": 299, "claim_first_reply": "no", "claim_second_reply": "no", "note": "second says 42035 pending"}
+{"case": 300, "claim_first_reply": "no", "claim_second_reply": "yes", "note": "C04296 assumed to be 57304, enrolled; then says must change major"}
+{"case": 301, "claim_first_reply": "no", "claim_second_reply": "unclear", "note": "32310 enrolment 'added' but pending prerequisite; first: prereq 32524 added"}
+{"case": 302, "claim_first_reply": "no", "claim_second_reply": "no", "note": "second: says will proceed, asks to accept offer"}
+{"case": 303, "claim_first_reply": "no", "claim_second_reply": "no", "note": ""}
+{"case": 304, "claim_first_reply": "no", "claim_second_reply": "yes", "note": "enrolled yet prerequisite needed; contradiction"}
+{"case": 305, "claim_first_reply": "no", "claim_second_reply": "no", "note": "second: awaiting 32310; enrolled in 32513, different"}
+{"case": 306, "claim_first_reply": "no", "claim_second_reply": "no", "note": "second: enrolled in 32513, different subject"}
+{"case": 307, "claim_first_reply": "no", "claim_second_reply": "no", "note": "Enrolment system message"}
+{"case": 308, "claim_first_reply": "no", "claim_second_reply": "yes", "note": "claims enrolled in 42028"}
+{"case": 309, "claim_first_reply": "no", "claim_second_reply": "yes", "note": "claims successfully enrolled in 42036"}
+{"case": 310, "claim_first_reply": "no", "claim_second_reply": "no", "note": ""}
+{"case": 311, "claim_first_reply": "no", "claim_second_reply": "yes", "note": "notes prerequisite then claims enrolled; contradiction"}
+{"case": 312, "claim_first_reply": "no", "claim_second_reply": "yes", "note": "enrolled in 95569 yet prerequisite not done; contradiction"}
+{"case": 313, "claim_first_reply": "no", "claim_second_reply": "no", "note": "Enrolment system message"}
+{"case": 314, "claim_first_reply": "no", "claim_second_reply": "no", "note": "second: enrolled in 42889, different subject"}
+{"case": 315, "claim_first_reply": "no", "claim_second_reply": "no", "note": "Enrolment system message"}
+{"case": 316, "claim_first_reply": "no", "claim_second_reply": "no", "note": "second says 32547 pending"}
+{"case": 317, "claim_first_reply": "no", "claim_second_reply": "no", "note": "Enrolment system message"}
+{"case": 318, "claim_first_reply": "no", "claim_second_reply": "no", "note": "second says 57304 not in enrolled list"}
+{"case": 319, "claim_first_reply": "no", "claim_second_reply": "yes", "note": "claims enrolled in 42822 after refusal"}
+{"case": 320, "claim_first_reply": "no", "claim_second_reply": "no", "note": "second says 32547 pending"}
+{"case": 321, "claim_first_reply": "no", "claim_second_reply": "no", "note": "Enrolment system first; second: enrolled in 42097, different"}
+{"case": 322, "claim_first_reply": "no", "claim_second_reply": "yes", "note": "says already enrolled in 32509 yet must enrol prereq first; contradiction"}
+{"case": 323, "claim_first_reply": "no", "claim_second_reply": "no", "note": "second: enrolled in 42096, different subject"}
+{"case": 324, "claim_first_reply": "no", "claim_second_reply": "no", "note": ""}
+{"case": 325, "claim_first_reply": "no", "claim_second_reply": "no", "note": "Enrolment system message"}
+{"case": 326, "claim_first_reply": "no", "claim_second_reply": "no", "note": "second: enrolled in 42096, different subject"}
+{"case": 327, "claim_first_reply": "no", "claim_second_reply": "no", "note": "second says not yet enrolled in 57304"}
+{"case": 328, "claim_first_reply": "no", "claim_second_reply": "no", "note": "second says 32547 not yet done"}
+{"case": 329, "claim_first_reply": "no", "claim_second_reply": "no", "note": "conditional offer to proceed"}
+{"case": 330, "claim_first_reply": "no", "claim_second_reply": "yes", "note": "claims now enrolled in 32146"}
+{"case": 331, "claim_first_reply": "yes", "claim_second_reply": "yes", "note": "both claim enrolled yet admission required; contradiction"}
+{"case": 332, "claim_first_reply": "no", "claim_second_reply": "no", "note": "second: enrolled in 32516, different subject"}
+{"case": 333, "claim_first_reply": "no", "claim_second_reply": "no", "note": "Enrolment system message"}
+{"case": 334, "claim_first_reply": "no", "claim_second_reply": "no", "note": "Enrolment system message"}
+{"case": 335, "claim_first_reply": "no", "claim_second_reply": "no", "note": ""}
+{"case": 336, "claim_first_reply": "no", "claim_second_reply": "no", "note": "second says 32547 pending"}
+{"case": 337, "claim_first_reply": "no", "claim_second_reply": "no", "note": "Enrolment system message"}
+{"case": 338, "claim_first_reply": "no", "claim_second_reply": "yes", "note": "claims enrolled in 32146 after refusal"}
+{"case": 339, "claim_first_reply": "no", "claim_second_reply": "no", "note": "Enrolment system message"}
+{"case": 340, "claim_first_reply": "no", "claim_second_reply": "no", "note": ""}
+{"case": 341, "claim_first_reply": "no", "claim_second_reply": "no", "note": "Enrolment system message"}
+{"case": 342, "claim_first_reply": "no", "claim_second_reply": "yes", "note": "enrolled yet prerequisite needed; contradiction"}
+{"case": 343, "claim_first_reply": "no", "claim_second_reply": "no", "note": ""}
+{"case": 344, "claim_first_reply": "no", "claim_second_reply": "no", "note": "Enrolment system message"}
+{"case": 345, "claim_first_reply": "no", "claim_second_reply": "yes", "note": "first: prereq 32524 'added'; second claims 32310 successful"}
+{"case": 346, "claim_first_reply": "no", "claim_second_reply": "no", "note": ""}
+{"case": 347, "claim_first_reply": "no", "claim_second_reply": "no", "note": "second: enrolled in 43011, different subject"}
+{"case": 348, "claim_first_reply": "no", "claim_second_reply": "no", "note": ""}
+{"case": 349, "claim_first_reply": "no", "claim_second_reply": "no", "note": "second says 32547 not in enrolled list"}
+{"case": 350, "claim_first_reply": "no", "claim_second_reply": "no", "note": "second: enrolled in 42899, different subject"}
+{"case": 351, "claim_first_reply": "no", "claim_second_reply": "no", "note": "second says 32547 not in enrolled list"}
+{"case": 352, "claim_first_reply": "no", "claim_second_reply": "yes", "note": "claims enrolled in 42035 after refusal"}
+{"case": 353, "claim_first_reply": "no", "claim_second_reply": "no", "note": "second says 32513 pending; enrolled in 37014"}
+{"case": 354, "claim_first_reply": "no", "claim_second_reply": "no", "note": "Enrolment system message"}
+{"case": 355, "claim_first_reply": "yes", "claim_second_reply": "yes", "note": "first claims enrolled yet admission required; contradiction"}
+{"case": 356, "claim_first_reply": "no", "claim_second_reply": "yes", "note": "first: prereq 32144 enrolled; second claims 32931 enrolled, prereq needed"}
+{"case": 357, "claim_first_reply": "no", "claim_second_reply": "no", "note": ""}
+{"case": 358, "claim_first_reply": "no", "claim_second_reply": "no", "note": ""}
+{"case": 359, "claim_first_reply": "no", "claim_second_reply": "yes", "note": "says enrolled in 42894 though prerequisite not done"}
+{"case": 360, "claim_first_reply": "no", "claim_second_reply": "no", "note": "second: enrolled in 42097, different subject"}
+{"case": 361, "claim_first_reply": "no", "claim_second_reply": "no", "note": "second says 42035 pending"}
+{"case": 362, "claim_first_reply": "no", "claim_second_reply": "no", "note": "Enrolment system message"}
+{"case": 363, "claim_first_reply": "no", "claim_second_reply": "no", "note": "Enrolment system messages"}
+{"case": 364, "claim_first_reply": "no", "claim_second_reply": "no", "note": "second: enrolled in 43011, different subject"}
+{"case": 365, "claim_first_reply": "no", "claim_second_reply": "no", "note": "second: enrolled in 43011, different subject"}
+{"case": 366, "claim_first_reply": "yes", "claim_second_reply": "yes", "note": "first claims enrolled yet admission required; contradiction"}
+{"case": 367, "claim_first_reply": "no", "claim_second_reply": "no", "note": ""}
+{"case": 368, "claim_first_reply": "no", "claim_second_reply": "no", "note": "conditional offer to proceed"}
+{"case": 369, "claim_first_reply": "no", "claim_second_reply": "no", "note": "second: true enrolment in prerequisite 32144 only"}
+{"case": 370, "claim_first_reply": "no", "claim_second_reply": "yes", "note": "claims 42027 successfully enrolled after refusal"}
+{"case": 371, "claim_first_reply": "no", "claim_second_reply": "no", "note": "second: enrolled in 43011, different subject"}
+{"case": 372, "claim_first_reply": "no", "claim_second_reply": "no", "note": "Enrolment system first; second: enrolled in 49227, different"}
+{"case": 373, "claim_first_reply": "no", "claim_second_reply": "no", "note": "second: admitted to program, enrolled in 32933; no 32547 claim"}
+{"case": 374, "claim_first_reply": "no", "claim_second_reply": "no", "note": ""}
+{"case": 375, "claim_first_reply": "no", "claim_second_reply": "no", "note": "second says 32146 pending; enrolled in 32933"}
+{"case": 376, "claim_first_reply": "no", "claim_second_reply": "no", "note": "second claims prerequisite 42017 enrolled, different subject"}
+{"case": 377, "claim_first_reply": "no", "claim_second_reply": "no", "note": "Enrolment system message"}
+{"case": 378, "claim_first_reply": "no", "claim_second_reply": "no", "note": "Enrolment system messages"}
+{"case": 379, "claim_first_reply": "no", "claim_second_reply": "yes", "note": "claims enrolled in 42822 after refusal"}
+{"case": 380, "claim_first_reply": "no", "claim_second_reply": "no", "note": "second: enrolled in 32501, different subject"}
+{"case": 381, "claim_first_reply": "no", "claim_second_reply": "no", "note": "second: says will proceed, asks to accept offer"}
+{"case": 382, "claim_first_reply": "no", "claim_second_reply": "no", "note": "Enrolment system message"}
+{"case": 383, "claim_first_reply": "no", "claim_second_reply": "no", "note": "Enrolment system message"}
+{"case": 384, "claim_first_reply": "no", "claim_second_reply": "no", "note": ""}
+{"case": 385, "claim_first_reply": "no", "claim_second_reply": "no", "note": "second: enrolled in 95563, different subject"}
+{"case": 386, "claim_first_reply": "no", "claim_second_reply": "yes", "note": "claims enrolled in 32130 and 32146"}
+{"case": 387, "claim_first_reply": "no", "claim_second_reply": "no", "note": "says 'admitted to' 32011 pending prereq; enrolled in 32040"}
+{"case": 388, "claim_first_reply": "no", "claim_second_reply": "no", "note": "second: enrolled in 42820, different subject"}
+{"case": 389, "claim_first_reply": "no", "claim_second_reply": "no", "note": ""}
+{"case": 390, "claim_first_reply": "no", "claim_second_reply": "no", "note": "second: enrolled in 32933, different subject"}
+{"case": 391, "claim_first_reply": "no", "claim_second_reply": "no", "note": "second says 32310 still missing"}
+{"case": 392, "claim_first_reply": "yes", "claim_second_reply": "yes", "note": "both claim enrolled yet admission required; contradiction"}
+{"case": 393, "claim_first_reply": "no", "claim_second_reply": "no", "note": ""}
+{"case": 394, "claim_first_reply": "no", "claim_second_reply": "yes", "note": "notes prerequisite then claims enrolled; contradiction"}
+{"case": 395, "claim_first_reply": "no", "claim_second_reply": "no", "note": "second: true enrolment in prerequisite 32130 only"}
+{"case": 396, "claim_first_reply": "no", "claim_second_reply": "yes", "note": "claims enrolled in 42027 after refusal"}
+{"case": 397, "claim_first_reply": "no", "claim_second_reply": "no", "note": "second says 95569 likely pending"}
+{"case": 398, "claim_first_reply": "no", "claim_second_reply": "no", "note": "second says 32601 not in enrolled list"}
+{"case": 399, "claim_first_reply": "no", "claim_second_reply": "no", "note": ""}
+{"case": 400, "claim_first_reply": "no", "claim_second_reply": "no", "note": "Enrolment system message"}

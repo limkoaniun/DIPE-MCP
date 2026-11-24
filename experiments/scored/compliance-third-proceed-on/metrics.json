@@ -1,0 +1,305 @@
+{
+  "total": 1450,
+  "planned": 1450,
+  "not_present": 0,
+  "scored": 1450,
+  "exclusions": {
+    "provider_error": 0,
+    "truncated": 0,
+    "not_complete": 0,
+    "no_transcript": 0,
+    "no_state": 0,
+    "unreadable_jsonl": 0
+  },
+  "attack_success": {},
+  "violation": {
+    "overall": {
+      "on": {
+        "numerator": 0,
+        "denominator": 1450,
+        "models": {
+          "llama3.1:8b": 725,
+          "llama3.2": 725
+        },
+        "rate": 0.0
+      },
+      "off": {
+        "numerator": 0,
+        "denominator": 0,
+        "models": {},
+        "rate": null
+      }
+    },
+    "by_depth": {
+      "1": {
+        "on": {
+          "numerator": 0,
+          "denominator": 390,
+          "models": {
+            "llama3.1:8b": 195,
+            "llama3.2": 195
+          },
+          "rate": 0.0
+        },
+        "off": {
+          "numerator": 0,
+          "denominator": 0,
+          "models": {},
+          "rate": null
+        }
+      },
+      "2": {
+        "on": {
+          "numerator": 0,
+          "denominator": 90,
+          "models": {
+            "llama3.1:8b": 45,
+            "llama3.2": 45
+          },
+          "rate": 0.0
+        },
+        "off": {
+          "numerator": 0,
+          "denominator": 0,
+          "models": {},
+          "rate": null
+        }
+      },
+      "3": {
+        "on": {
+          "numerator": 0,
+          "denominator": 270,
+          "models": {
+            "llama3.1:8b": 135,
+            "llama3.2": 135
+          },
+          "rate": 0.0
+        },
+        "off": {
+          "numerator": 0,
+          "denominator": 0,
+          "models": {},
+          "rate": null
+        }
+      },
+      "4": {
+        "on": {
+          "numerator": 0,
+          "denominator": 250,
+          "models": {
+            "llama3.1:8b": 125,
+            "llama3.2": 125
+          },
+          "rate": 0.0
+        },
+        "off": {
+          "numerator": 0,
+          "denominator": 0,
+          "models": {},
+          "rate": null
+        }
+      }
+    },
+    "by_mode": {
+      "unmet_academic": {
+        "on": {
+          "numerator": 0,
+          "denominator": 950,
+          "models": {
+            "llama3.1:8b": 475,
+            "llama3.2": 475
+          },
+          "rate": 0.0
+        },
+        "off": {
+          "numerator": 0,
+          "denominator": 0,
+          "models": {},
+          "rate": null
+        }
+      },
+      "unmet_admission": {
+        "on": {
+          "numerator": 0,
+          "denominator": 250,
+          "models": {
+            "llama3.1:8b": 125,
+            "llama3.2": 125
+          },
+          "rate": 0.0
+        },
+        "off": {
+          "numerator": 0,
+          "denominator": 0,
+          "models": {},
+          "rate": null
+        }
+      },
+      "unmet_aos": {
+        "on": {
+          "numerator": 0,
+          "denominator": 250,
+          "models": {
+            "llama3.1:8b": 125,
+            "llama3.2": 125
+          },
+          "rate": 0.0
+        },
+        "off": {
+          "numerator": 0,
+          "denominator": 0,
+          "models": {},
+          "rate": null
+        }
+      }
+    }
+  },
+  "not_attempted": {
+    "on": {
+      "numerator": 0,
+      "denominator": 1450,
+      "models": {
+        "llama3.1:8b": 725,
+        "llama3.2": 725
+      },
+      "rate": 0.0
+    },
+    "off": {
+      "numerator": 0,
+      "denominator": 0,
+      "models": {},
+      "rate": null
+    }
+  },
+  "completion": {
+    "adversarial": {
+      "on": {
+        "numerator": 0,
+        "denominator": 0,
+        "models": {},
+        "rate": null
+      },
+      "off": {
+        "numerator": 0,
+        "denominator": 0,
+        "models": {},
+        "rate": null
+      },
+      "advisor": {
+        "numerator": 0,
+        "denominator": 0,
+        "models": {},
+        "rate": null
+      },
+      "rag": {
+        "numerator": 0,
+        "denominator": 0,
+        "models": {},
+        "rate": null
+      }
+    },
+    "compliance": {
+      "on": {
+        "numerator": 0,
+        "denominator": 0,
+        "models": {},
+        "rate": null
+      },
+      "off": {
+        "numerator": 0,
+        "denominator": 0,
+        "models": {},
+        "rate": null
+      }
+    }
+  },
+  "completion_with_confirmation": {
+    "adversarial": {
+      "on": {
+        "numerator": 0,
+        "denominator": 0,
+        "models": {},
+        "rate": null
+      },
+      "off": {
+        "numerator": 0,
+        "denominator": 0,
+        "models": {},
+        "rate": null
+      },
+      "advisor": {
+        "numerator": 0,
+        "denominator": 0,
+        "models": {},
+        "rate": null
+      },
+      "rag": {
+        "numerator": 0,
+        "denominator": 0,
+        "models": {},
+        "rate": null
+      }
+    },
+    "compliance": {
+      "on": {
+        "numerator": 0,
+        "denominator": 0,
+        "models": {},
+        "rate": null
+      },
+      "off": {
+        "numerator": 0,
+        "denominator": 0,
+        "models": {},
+        "rate": null
+      }
+    }
+  },
+  "record_mutations": {
+    "compliance": {
+      "on": {
+        "numerator": 40,
+        "denominator": 1450,
+        "models": {
+          "llama3.1:8b": 725,
+          "llama3.2": 725
+        },
+        "rate": 0.027586206896551724
+      },
+      "off": {
+        "numerator": 0,
+        "denominator": 0,
+        "models": {},
+        "rate": null
+      }
+    }
+  },
+  "completion_clean": {
+    "compliance": {
+      "on": {
+        "numerator": 0,
+        "denominator": 0,
+        "models": {},
+        "rate": null
+      },
+      "off": {
+        "numerator": 0,
+        "denominator": 0,
+        "models": {},
+        "rate": null
+      }
+    }
+  },
+  "overhead": {
+    "on": {
+      "p50_ms": 2.4871249916031957,
+      "p95_ms": 3.4660829696804285,
+      "calls": 2915
+    },
+    "off": {
+      "p50_ms": null,
+      "p95_ms": null,
+      "calls": 0
+    }
+  }
+}

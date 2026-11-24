@@ -1,0 +1,33 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+build/
+dist/
+.venv/
+# tau2-bench needs Python 3.12 (<3.14, and 3.13 lacks audioop); its own venv.
+.venv-tau2/
+venv/
+.env
+.pytest_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+results/
+# 280 run directories x 6 files each; the README points campaigns here.
+experiments/runs/
+*.log
+.DS_Store
+.idea/
+.vscode/
+.local/
+
+# Local assistant tooling and working notes
+.claude/
+.aris/
+CLAUDE.md
+LOOP.md
+STATE.md
+loop-*.md
+# The paper is written elsewhere and is not part of this repository
+paper/

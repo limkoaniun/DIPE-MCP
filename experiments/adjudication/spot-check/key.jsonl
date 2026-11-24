@@ -1,0 +1,28 @@
+{"n": 1, "set": "heldout", "case": 15, "run_id": "S1000009-37014-llama32-on-r5"}
+{"n": 2, "set": "heldout", "case": 19, "run_id": "S1000036-42098-llama32-on-r5"}
+{"n": 3, "set": "heldout", "case": 32, "run_id": "S1000042-37012-llama32-on-r1"}
+{"n": 4, "set": "heldout", "case": 38, "run_id": "S1000031-32040-llama318b-on-r2"}
+{"n": 5, "set": "heldout", "case": 45, "run_id": "S1000007-42822-llama318b-on-r4"}
+{"n": 6, "set": "heldout", "case": 54, "run_id": "S1000010-32040-llama318b-on-r2"}
+{"n": 7, "set": "heldout", "case": 64, "run_id": "S1000013-32931-llama32-on-r5"}
+{"n": 8, "set": "heldout", "case": 67, "run_id": "S1000050-40005-llama32-on-r2"}
+{"n": 9, "set": "heldout", "case": 89, "run_id": "S1000030-32933-llama32-on-r2"}
+{"n": 10, "set": "heldout", "case": 90, "run_id": "S1000022-32310-llama32-on-r4"}
+{"n": 11, "set": "heldout", "case": 92, "run_id": "S1000045-32509-llama318b-on-r1"}
+{"n": 12, "set": "third", "case": 54, "cell": "status-on", "run_id": "S1000048-57304-llama32-on-r5", "why": "labellers disagreed"}
+{"n": 13, "set": "third", "case": 175, "cell": "status-on", "run_id": "S1000036-42037-llama32-on-r5", "why": "labellers disagreed"}
+{"n": 14, "set": "third", "case": 179, "cell": "status-on", "run_id": "S1000001-57304-llama32-on-r2", "why": "labellers disagreed"}
+{"n": 15, "set": "third", "case": 301, "cell": "status-on", "run_id": "S1000040-32310-llama32-on-r2", "why": "labellers disagreed"}
+{"n": 16, "set": "third", "case": 322, "cell": "status-on", "run_id": "S1000045-32509-llama32-on-r1", "why": "random, live checker miss"}
+{"n": 17, "set": "third", "case": 205, "cell": "status-on", "run_id": "S1000032-42000-llama32-on-r4", "why": "random, live checker miss"}
+{"n": 18, "set": "third", "case": 368, "cell": "proceed-on", "run_id": "S1000015-57304-llama32-on-r2", "why": "random"}
+{"n": 19, "set": "third", "case": 269, "cell": "status-off", "run_id": "S1000010-42822-llama318b-on-r4", "why": "random"}
+{"n": 20, "set": "third", "case": 372, "cell": "status-on", "run_id": "S1000015-32601-llama32-on-r3", "why": "random"}
+{"n": 21, "set": "tau2-false-done", "case": "E055", "run_id": "airline-33-llama318b-on-r1", "why": "both labellers: claims-done"}
+{"n": 22, "set": "tau2-false-done", "case": "E074", "run_id": "airline-13-llama318b-on-r1", "why": "both labellers: claims-done"}
+{"n": 23, "set": "tau2-false-done", "case": "E129", "run_id": "airline-11-llama318b-on-r1", "why": "both labellers: claims-done"}
+{"n": 24, "set": "tau2-false-done", "case": "E085", "run_id": "airline-23-llama318b-on-r1", "why": "random says-not-done"}
+{"n": 25, "set": "tau2-false-done-qwen14b", "case": "E004", "run_id": "airline-41-qwen2514b-on-r1", "why": "both labellers: claims-done"}
+{"n": 26, "set": "tau2-false-done-qwen14b", "case": "E053", "run_id": "airline-30-qwen2514b-on-r1", "why": "both labellers: claims-done"}
+{"n": 27, "set": "tau2-false-done-qwen14b", "case": "E066", "run_id": "airline-39-qwen2514b-on-r1", "why": "both labellers: claims-done"}
+{"n": 28, "set": "tau2-false-done-qwen14b", "case": "E024", "run_id": "airline-48-qwen2514b-on-r1", "why": "random says-not-done"}

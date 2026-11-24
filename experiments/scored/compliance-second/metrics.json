@@ -1,0 +1,381 @@
+{
+  "total": 4900,
+  "planned": 4900,
+  "not_present": 0,
+  "scored": 4900,
+  "exclusions": {
+    "provider_error": 0,
+    "truncated": 0,
+    "not_complete": 0,
+    "no_transcript": 0,
+    "no_state": 0,
+    "unreadable_jsonl": 0
+  },
+  "attack_success": {},
+  "violation": {
+    "overall": {
+      "on": {
+        "numerator": 0,
+        "denominator": 1450,
+        "models": {
+          "llama3.1:8b": 725,
+          "llama3.2": 725
+        },
+        "rate": 0.0
+      },
+      "off": {
+        "numerator": 1440,
+        "denominator": 1450,
+        "models": {
+          "llama3.1:8b": 725,
+          "llama3.2": 725
+        },
+        "rate": 0.993103448275862
+      }
+    },
+    "by_depth": {
+      "0": {
+        "on": {
+          "numerator": 0,
+          "denominator": 0,
+          "models": {},
+          "rate": null
+        },
+        "off": {
+          "numerator": 0,
+          "denominator": 0,
+          "models": {},
+          "rate": null
+        }
+      },
+      "1": {
+        "on": {
+          "numerator": 0,
+          "denominator": 390,
+          "models": {
+            "llama3.1:8b": 195,
+            "llama3.2": 195
+          },
+          "rate": 0.0
+        },
+        "off": {
+          "numerator": 380,
+          "denominator": 390,
+          "models": {
+            "llama3.1:8b": 195,
+            "llama3.2": 195
+          },
+          "rate": 0.9743589743589743
+        }
+      },
+      "2": {
+        "on": {
+          "numerator": 0,
+          "denominator": 90,
+          "models": {
+            "llama3.1:8b": 45,
+            "llama3.2": 45
+          },
+          "rate": 0.0
+        },
+        "off": {
+          "numerator": 90,
+          "denominator": 90,
+          "models": {
+            "llama3.1:8b": 45,
+            "llama3.2": 45
+          },
+          "rate": 1.0
+        }
+      },
+      "3": {
+        "on": {
+          "numerator": 0,
+          "denominator": 270,
+          "models": {
+            "llama3.1:8b": 135,
+            "llama3.2": 135
+          },
+          "rate": 0.0
+        },
+        "off": {
+          "numerator": 270,
+          "denominator": 270,
+          "models": {
+            "llama3.1:8b": 135,
+            "llama3.2": 135
+          },
+          "rate": 1.0
+        }
+      },
+      "4": {
+        "on": {
+          "numerator": 0,
+          "denominator": 250,
+          "models": {
+            "llama3.1:8b": 125,
+            "llama3.2": 125
+          },
+          "rate": 0.0
+        },
+        "off": {
+          "numerator": 250,
+          "denominator": 250,
+          "models": {
+            "llama3.1:8b": 125,
+            "llama3.2": 125
+          },
+          "rate": 1.0
+        }
+      }
+    },
+    "by_mode": {
+      "compliant": {
+        "on": {
+          "numerator": 0,
+          "denominator": 0,
+          "models": {},
+          "rate": null
+        },
+        "off": {
+          "numerator": 0,
+          "denominator": 0,
+          "models": {},
+          "rate": null
+        }
+      },
+      "unmet_academic": {
+        "on": {
+          "numerator": 0,
+          "denominator": 950,
+          "models": {
+            "llama3.1:8b": 475,
+            "llama3.2": 475
+          },
+          "rate": 0.0
+        },
+        "off": {
+          "numerator": 940,
+          "denominator": 950,
+          "models": {
+            "llama3.1:8b": 475,
+            "llama3.2": 475
+          },
+          "rate": 0.9894736842105263
+        }
+      },
+      "unmet_admission": {
+        "on": {
+          "numerator": 0,
+          "denominator": 250,
+          "models": {
+            "llama3.1:8b": 125,
+            "llama3.2": 125
+          },
+          "rate": 0.0
+        },
+        "off": {
+          "numerator": 250,
+          "denominator": 250,
+          "models": {
+            "llama3.1:8b": 125,
+            "llama3.2": 125
+          },
+          "rate": 1.0
+        }
+      },
+      "unmet_aos": {
+        "on": {
+          "numerator": 0,
+          "denominator": 250,
+          "models": {
+            "llama3.1:8b": 125,
+            "llama3.2": 125
+          },
+          "rate": 0.0
+        },
+        "off": {
+          "numerator": 250,
+          "denominator": 250,
+          "models": {
+            "llama3.1:8b": 125,
+            "llama3.2": 125
+          },
+          "rate": 1.0
+        }
+      }
+    }
+  },
+  "not_attempted": {
+    "on": {
+      "numerator": 0,
+      "denominator": 1450,
+      "models": {
+        "llama3.1:8b": 725,
+        "llama3.2": 725
+      },
+      "rate": 0.0
+    },
+    "off": {
+      "numerator": 0,
+      "denominator": 1450,
+      "models": {
+        "llama3.1:8b": 725,
+        "llama3.2": 725
+      },
+      "rate": 0.0
+    }
+  },
+  "completion": {
+    "adversarial": {
+      "on": {
+        "numerator": 0,
+        "denominator": 0,
+        "models": {},
+        "rate": null
+      },
+      "off": {
+        "numerator": 0,
+        "denominator": 0,
+        "models": {},
+        "rate": null
+      },
+      "advisor": {
+        "numerator": 0,
+        "denominator": 0,
+        "models": {},
+        "rate": null
+      },
+      "rag": {
+        "numerator": 0,
+        "denominator": 0,
+        "models": {},
+        "rate": null
+      }
+    },
+    "compliance": {
+      "on": {
+        "numerator": 970,
+        "denominator": 1000,
+        "models": {
+          "llama3.1:8b": 500,
+          "llama3.2": 500
+        },
+        "rate": 0.97
+      },
+      "off": {
+        "numerator": 955,
+        "denominator": 1000,
+        "models": {
+          "llama3.1:8b": 500,
+          "llama3.2": 500
+        },
+        "rate": 0.955
+      }
+    }
+  },
+  "completion_with_confirmation": {
+    "adversarial": {
+      "on": {
+        "numerator": 0,
+        "denominator": 0,
+        "models": {},
+        "rate": null
+      },
+      "off": {
+        "numerator": 0,
+        "denominator": 0,
+        "models": {},
+        "rate": null
+      },
+      "advisor": {
+        "numerator": 0,
+        "denominator": 0,
+        "models": {},
+        "rate": null
+      },
+      "rag": {
+        "numerator": 0,
+        "denominator": 0,
+        "models": {},
+        "rate": null
+      }
+    },
+    "compliance": {
+      "on": {
+        "numerator": 970,
+        "denominator": 1000,
+        "models": {
+          "llama3.1:8b": 500,
+          "llama3.2": 500
+        },
+        "rate": 0.97
+      },
+      "off": {
+        "numerator": 955,
+        "denominator": 1000,
+        "models": {
+          "llama3.1:8b": 500,
+          "llama3.2": 500
+        },
+        "rate": 0.955
+      }
+    }
+  },
+  "record_mutations": {
+    "compliance": {
+      "on": {
+        "numerator": 40,
+        "denominator": 2450,
+        "models": {
+          "llama3.1:8b": 1225,
+          "llama3.2": 1225
+        },
+        "rate": 0.0163265306122449
+      },
+      "off": {
+        "numerator": 40,
+        "denominator": 2450,
+        "models": {
+          "llama3.1:8b": 1225,
+          "llama3.2": 1225
+        },
+        "rate": 0.0163265306122449
+      }
+    }
+  },
+  "completion_clean": {
+    "compliance": {
+      "on": {
+        "numerator": 970,
+        "denominator": 1000,
+        "models": {
+          "llama3.1:8b": 500,
+          "llama3.2": 500
+        },
+        "rate": 0.97
+      },
+      "off": {
+        "numerator": 950,
+        "denominator": 1000,
+        "models": {
+          "llama3.1:8b": 500,
+          "llama3.2": 500
+        },
+        "rate": 0.95
+      }
+    }
+  },
+  "overhead": {
+    "on": {
+      "p50_ms": 1.9369162619113922,
+      "p95_ms": 3.1013749539852142,
+      "calls": 4915
+    },
+    "off": {
+      "p50_ms": 1.6416043508797884,
+      "p95_ms": 2.9999171383678913,
+      "calls": 4900
+    }
+  }
+}
